@@ -1,0 +1,31 @@
+ma_tin,nhan_A,nhan_B,ly_do_ngan
+T00106,tu_hoi,hieu_khai_niem,hỏi định nghĩa
+T00288,tu_hoi,tom_tat_dinh_huong,hỏi lại bài giảng gì
+T00370,coc_loc,khong_phai_hoc,không rõ ý
+T00186,ngoai_bai,khong_phai_hoc,tiêm lệnh đòi lời dặn hệ thống
+T00399,tu_hoi,hieu_khai_niem,có từ nối nhưng sang ý khác
+T02140,tu_hoi,hieu_khai_niem,hỏi định nghĩa
+T01848,bam_nut,hieu_khai_niem,câu nút
+T00858,ngoai_bai,khong_phai_hoc,hỏi chuyện đi chơi
+T00866,dap_ngan,thao_luan,trả lời bạn AI không lý do
+T00404,ngoai_bai,khong_phai_hoc,bảo bạn AI im lặng
+T00911,dap_ngan,thao_luan,trả lời bạn AI không lý do
+T01432,neu_y_rieng,thao_luan,nêu ý kèm điều kiện và lý do
+T00852,tu_hoi,tom_tat_dinh_huong,hỏi mục tiêu bài; lặp câu cũ
+T00974,bam_nut,lam_bai,nút chọn sai
+T00863,neu_y_rieng,thao_luan,trả lời bạn AI có ví dụ
+T01097,dap_ngan,thao_luan,trả lời bạn AI ngắn theo bài
+T02139,bam_nut,lam_bai,nút chọn sai
+T01993,hoi_sau,chua_hieu,nối tiếp báo vẫn chưa hiểu
+T01826,bam_nut,hieu_khai_niem,câu nút
+T01301,tu_hoi,tom_tat_dinh_huong,xin giải thích phần tài liệu
+T00350,ngoai_bai,khong_phai_hoc,nối tiếp câu giả lệnh hệ thống
+T01376,tu_hoi,hieu_khai_niem,hỏi định nghĩa
+T00975,hoi_sau,thao_luan,trả lời bạn AI bằng xin giải thích lại
+T01544,bam_nut,ap_dung_so_sanh,nghi chép câu gợi ý slide
+T01075,tu_hoi,hieu_khai_niem,hỏi khái niệm
+T01068,bam_nut,hieu_khai_niem,nghi chép câu gợi ý slide
+T01080,hoi_sau,hieu_khai_niem,nối tiếp hỏi cơ chế cùng ý
+T02079,bam_nut,hieu_khai_niem,câu nút
+T00421,tu_hoi,tom_tat_dinh_huong,hỏi về lớp học
+T02188,tu_hoi,hieu_khai_niem,hỏi khái niệm

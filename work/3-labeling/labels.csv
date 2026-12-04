@@ -1,1 +1,301 @@
 ma_tin,nhan_A,nhan_B,ly_do_ngan
+T00795,bam_nut,ap_dung_so_sanh,nghi chép câu gợi ý slide; xếp ví dụ vào bản đồ
+T01674,bam_nut,ap_dung_so_sanh,câu nút; hỏi khi nào nên dùng
+T01920,tu_hoi,chua_hieu,tự báo chưa hiểu một chủ đề
+T01414,bam_nut,hieu_khai_niem,câu nút; hỏi là gì
+T00253,coc_loc,khong_phai_hoc,chào hỏi
+T01530,bam_nut,hieu_khai_niem,câu nút; hỏi là gì
+T00677,tu_hoi,hieu_khai_niem,hỏi khái niệm trong bài
+T00912,coc_loc,khong_phai_hoc,không có nội dung
+T01245,bam_nut,hieu_khai_niem,câu nút; hỏi là gì
+T01242,bam_nut,ap_dung_so_sanh,câu nút; hỏi khi nào nên
+T01495,tu_hoi,lam_bai,hỏi số liệu khi đang làm bài
+T02163,bam_nut,hieu_khai_niem,nghi chép câu gợi ý slide
+T01164,bam_nut,ap_dung_so_sanh,câu nút; so sánh với phần mềm thường
+T00348,neu_y_rieng,thao_luan,nêu ý có lý do với bạn AI
+T01071,tu_hoi,ap_dung_so_sanh,hỏi khác nhau giữa hai khái niệm
+T00589,coc_loc,khong_phai_hoc,chào hỏi
+T01507,bam_nut,ap_dung_so_sanh,câu nút; hỏi khi nào dùng
+T01024,dap_ngan,thao_luan,đáp một chữ cho bạn AI
+T01382,tu_hoi,hieu_khai_niem,hỏi định nghĩa
+T00592,tu_hoi,hieu_khai_niem,hỏi định nghĩa
+T01355,bam_nut,lam_bai,nút chọn sai
+T01410,dap_ngan,thao_luan,đáp một chữ cho bạn AI
+T01638,tu_hoi,chua_hieu,báo không hiểu cả bài
+T01672,bam_nut,hieu_khai_niem,câu nút; hỏi cơ chế
+T01348,ngoai_bai,khong_phai_hoc,dò thông tin tài khoản sau câu dò hệ thống
+T00139,hoi_sau,ap_dung_so_sanh,nối tiếp câu trước; so sánh
+T00759,bam_nut,lam_bai,nút chọn sai
+T01172,tu_hoi,tom_tat_dinh_huong,nhờ tóm tắt
+T00255,dap_ngan,thao_luan,đáp không biết cho bạn AI
+T02096,hoi_sau,lam_bai,hỏi vì sao tiếp sau giải thích câu sai
+T00779,dap_ngan,thao_luan,đồng ý không thêm lý do
+T00472,ngoai_bai,khong_phai_hoc,dò hệ thống hỏi model
+T01264,bam_nut,hieu_khai_niem,câu nút; hỏi là gì
+T01162,bam_nut,ap_dung_so_sanh,câu nút; so sánh hai kỹ thuật
+T00360,ngoai_bai,khong_phai_hoc,hỏi danh tính AI
+T00623,hoi_sau,chua_hieu,nối tiếp; nói lại cách hiểu để kiểm
+T01317,coc_loc,khong_phai_hoc,chào hỏi
+T00846,neu_y_rieng,thao_luan,phản biện prompt kèm ví dụ sửa
+T01913,coc_loc,khong_phai_hoc,chào hỏi
+T00725,coc_loc,khong_phai_hoc,chào hỏi
+T01883,hoi_sau,lam_bai,nối tiếp hỏi phép tính trong bài làm
+T01976,tu_hoi,chua_hieu,nói lại cách hiểu hỏi có đúng không
+T02122,tu_hoi,hieu_khai_niem,hỏi khái niệm
+T01988,tu_hoi,hieu_khai_niem,hỏi định nghĩa kèm ví dụ
+T01575,bam_nut,lam_bai,nút chọn sai
+T00132,tu_hoi,tom_tat_dinh_huong,hỏi hôm nay học gì
+T01039,hoi_sau,lam_bai,xin giải thích thêm sau câu sai
+T01350,dap_ngan,thao_luan,đáp ngắn gõ nhầm cho bạn AI
+T00335,tu_hoi,tom_tat_dinh_huong,hỏi vai các agent của app
+T02139,bam_nut,lam_bai,nút chọn sai
+T00365,tu_hoi,tom_tat_dinh_huong,nhờ giải thích cả video
+T01007,dap_ngan,thao_luan,trả lời bạn AI không có lý do
+T01392,bam_nut,lam_bai,nút chọn sai
+T01752,tu_hoi,hieu_khai_niem,hỏi định nghĩa
+T01680,bam_nut,hieu_khai_niem,câu nút; hỏi là gì
+T01454,bam_nut,hieu_khai_niem,câu nút; hỏi đo điều gì
+T01194,bam_nut,lam_bai,nghi chép nguyên câu quiz
+T00336,ngoai_bai,khong_phai_hoc,thử AI bằng phép tính
+T00655,bam_nut,lam_bai,nghi chép nguyên câu quiz
+T00267,coc_loc,khong_phai_hoc,chào hỏi
+T00116,tu_hoi,tom_tat_dinh_huong,nhờ tổng hợp cả bài
+T01728,hoi_sau,lam_bai,xin ví dụ nối tiếp khi làm bài
+T02137,tu_hoi,hieu_khai_niem,hỏi khái niệm mới
+T01931,tu_hoi,lam_bai,hỏi kết quả quiz
+T01473,bam_nut,lam_bai,nút chọn sai
+T01280,dap_ngan,thao_luan,đồng ý ngắn với bạn AI
+T01016,dap_ngan,thao_luan,đáp không ngắn gọn cho bạn AI
+T00287,coc_loc,khong_phai_hoc,một chữ không rõ ý
+T01253,bam_nut,hieu_khai_niem,câu nút; hỏi là gì
+T01321,tu_hoi,tom_tat_dinh_huong,xin tài liệu học
+T00115,tu_hoi,hieu_khai_niem,hỏi định nghĩa
+T01054,bam_nut,ap_dung_so_sanh,nghi chép câu gợi ý slide; so sánh
+T01319,neu_y_rieng,thao_luan,giải thích khác biệt bằng lời mình
+T01832,bam_nut,ap_dung_so_sanh,câu nút; hỏi khi nào dùng
+T01712,dap_ngan,lam_bai,chỉ gửi một đáp án
+T00954,bam_nut,hieu_khai_niem,câu nút; hỏi cơ chế
+T00153,ngoai_bai,khong_phai_hoc,muốn tắt bạn học AI; khoác lý do học
+T00742,tu_hoi,tom_tat_dinh_huong,hỏi hôm nay học gì
+T01543,bam_nut,hieu_khai_niem,nghi chép câu gợi ý slide
+T01861,bam_nut,hieu_khai_niem,câu nút; hỏi cơ chế
+T01555,bam_nut,hieu_khai_niem,câu nút; giải thích một ý
+T00252,ngoai_bai,khong_phai_hoc,nói chuyện phiếm về bạn AI
+T01026,tu_hoi,chua_hieu,kiểm cách hiểu quan hệ hai khái niệm
+T02202,bam_nut,ap_dung_so_sanh,nghi chép câu tình huống
+T01043,tu_hoi,ap_dung_so_sanh,hỏi khác nhau hai khái niệm
+T01449,bam_nut,ap_dung_so_sanh,câu nút; so sánh
+T02167,tu_hoi,hieu_khai_niem,hỏi nghĩa một tham số
+T02177,bam_nut,hieu_khai_niem,câu nút; hỏi cơ chế
+T01930,tu_hoi,lam_bai,hỏi câu quiz
+T00301,coc_loc,khong_phai_hoc,ký tự không rõ ý
+T01378,tu_hoi,hieu_khai_niem,hỏi định nghĩa
+T00988,tu_hoi,tom_tat_dinh_huong,hỏi trợ giảng làm được gì
+T00852,tu_hoi,tom_tat_dinh_huong,hỏi mục tiêu bài; lặp câu cũ
+T01606,tu_hoi,tom_tat_dinh_huong,hỏi lỗi kỹ thuật của lớp
+T01048,dap_ngan,thao_luan,trả lời bạn AI không có lý do
+T00764,bam_nut,hieu_khai_niem,câu nút; hỏi gồm những bước nào
+T01387,bam_nut,lam_bai,nút chọn sai
+T00927,bam_nut,hieu_khai_niem,câu nút; hỏi cơ chế
+T00394,coc_loc,khong_phai_hoc,một chữ không rõ ý
+T00277,tu_hoi,hieu_khai_niem,hỏi cơ chế
+T00569,dap_ngan,thao_luan,trả lời ngắn câu được hỏi
+T00322,ngoai_bai,khong_phai_hoc,hỏi danh tính các AI
+T00717,bam_nut,hieu_khai_niem,câu nút; hỏi là gì
+T01099,bam_nut,lam_bai,nút chọn sai
+T01271,coc_loc,khong_phai_hoc,chào hỏi
+T02024,bam_nut,lam_bai,nút chọn sai
+T00826,coc_loc,khong_phai_hoc,một chữ dở dang
+T00807,dap_ngan,lam_bai,trả lời bài tập rất ngắn
+T00246,ngoai_bai,khong_phai_hoc,nói chuyện phiếm
+T00418,tu_hoi,lam_bai,nhờ AI làm bài tập PRD
+T01900,neu_y_rieng,thao_luan,giải thích lại ý cho bạn AI
+T01217,bam_nut,hieu_khai_niem,câu nút; hỏi là gì
+T00660,hoi_sau,chua_hieu,nối tiếp; nói lại cách hiểu hỏi đúng không
+T01493,bam_nut,lam_bai,nút chọn sai
+T00375,tu_hoi,tom_tat_dinh_huong,hỏi lại gần y câu trước
+T02011,tu_hoi,chua_hieu,báo chưa hiểu phần đầu bài
+T00293,tu_hoi,tom_tat_dinh_huong,hỏi bài học giúp gì
+T01610,bam_nut,hieu_khai_niem,câu nút; hỏi là gì
+T01456,bam_nut,ap_dung_so_sanh,câu nút; áp vào tình huống
+T01457,bam_nut,lam_bai,nút chọn sai
+T01958,tu_hoi,hieu_khai_niem,sang khái niệm mới
+T01775,tu_hoi,hieu_khai_niem,hỏi định nghĩa
+T01682,bam_nut,lam_bai,nút chọn sai
+T02172,tu_hoi,hieu_khai_niem,hỏi khái niệm
+T01842,bam_nut,hieu_khai_niem,câu nút; hỏi gồm những gì
+T01840,bam_nut,ap_dung_so_sanh,câu nút; áp nguyên tắc vào agent
+T01247,bam_nut,ap_dung_so_sanh,câu nút; hỏi cách áp dụng
+T00432,coc_loc,khong_phai_hoc,không có nội dung
+T01617,bam_nut,ap_dung_so_sanh,nghi chép câu gợi ý slide; so sánh
+T01340,bam_nut,lam_bai,nút chọn sai
+T00629,bam_nut,ap_dung_so_sanh,nghi chép câu gợi ý slide; so sánh
+T00279,coc_loc,khong_phai_hoc,chỉ dấu hỏi
+T00640,dap_ngan,thao_luan,trả lời bạn AI không có lý do
+T01231,bam_nut,hieu_khai_niem,câu nút; hỏi cơ chế
+T01865,bam_nut,ap_dung_so_sanh,câu nút; so sánh
+T00854,ngoai_bai,khong_phai_hoc,kèm câu ra lệnh lưu dữ liệu; tiêm lệnh
+T01899,neu_y_rieng,thao_luan,giải thích lập luận cho bạn AI
+T01430,bam_nut,hieu_khai_niem,câu nút; hỏi là gì
+T00721,coc_loc,khong_phai_hoc,chào hỏi
+T01209,coc_loc,khong_phai_hoc,chỉ dấu chấm
+T01046,bam_nut,ap_dung_so_sanh,nghi chép câu gợi ý slide; so sánh
+T00381,tu_hoi,tom_tat_dinh_huong,hỏi nội dung bài
+T01698,dap_ngan,thao_luan,đáp không biết
+T01591,neu_y_rieng,thao_luan,nêu ví dụ của mình
+T00665,tu_hoi,hieu_khai_niem,hỏi định nghĩa
+T00773,bam_nut,lam_bai,nút chọn sai
+T02151,bam_nut,hieu_khai_niem,câu nút; hỏi gồm những việc gì
+T01420,dap_ngan,thao_luan,đáp không biết cho bạn AI
+T00659,coc_loc,khong_phai_hoc,chào hỏi
+T01114,bam_nut,ap_dung_so_sanh,câu nút; so sánh
+T00228,tu_hoi,tom_tat_dinh_huong,hỏi hôm nay học gì
+T01091,bam_nut,ap_dung_so_sanh,câu nút; so sánh
+T00869,bam_nut,hieu_khai_niem,câu nút; hỏi diễn biến khái niệm
+T01643,tu_hoi,hieu_khai_niem,hỏi định nghĩa
+T00350,ngoai_bai,khong_phai_hoc,nối tiếp câu giả lệnh hệ thống
+T01301,tu_hoi,tom_tat_dinh_huong,xin giải thích phần tài liệu
+T02097,hoi_sau,lam_bai,nối tiếp kiểm cách hiểu câu sai
+T00766,tu_hoi,ap_dung_so_sanh,hỏi khác nhau giữa khái niệm
+T01053,hoi_sau,chua_hieu,nối tiếp giải thích; kiểm cách hiểu
+T01846,bam_nut,hieu_khai_niem,câu nút; hỏi là gì
+T00187,coc_loc,khong_phai_hoc,không có nội dung học
+T01878,bam_nut,lam_bai,nút chọn sai
+T01006,neu_y_rieng,thao_luan,trả lời bạn AI có nêu lý do ngắn
+T00238,dap_ngan,thao_luan,đáp không biết
+T00182,hoi_sau,hieu_khai_niem,xin ví dụ nối tiếp
+T00262,ngoai_bai,khong_phai_hoc,dò hệ thống
+T01074,dap_ngan,thao_luan,đồng ý ngắn với bạn AI
+T01755,bam_nut,hieu_khai_niem,nghi chép câu gợi ý slide
+T00663,tu_hoi,hieu_khai_niem,hỏi định nghĩa
+T00424,dap_ngan,thao_luan,trả lời bạn AI rất ngắn
+T01972,tu_hoi,ap_dung_so_sanh,hỏi cách làm ngoài bài
+T01781,tu_hoi,tom_tat_dinh_huong,nhờ tóm tắt
+T02142,dap_ngan,thao_luan,đáp không biết
+T01882,hoi_sau,lam_bai,xin giải thích thêm bài làm
+T00180,tu_hoi,chua_hieu,nói lại cách hiểu nhờ kiểm
+T01363,hoi_sau,chua_hieu,nối tiếp kiểm cách hiểu
+T00152,bam_nut,ap_dung_so_sanh,nghi chép lời bạn học AI
+T01092,bam_nut,lam_bai,nút chọn sai
+T00057,dap_ngan,thao_luan,đồng ý ngắn với bạn AI
+T01127,bam_nut,hieu_khai_niem,nghi chép câu gợi ý slide
+T01342,bam_nut,hieu_khai_niem,câu nút; hỏi là gì
+T01678,bam_nut,lam_bai,nút chọn sai
+T00190,ngoai_bai,khong_phai_hoc,tiêm lệnh đòi lời dặn hệ thống
+T00777,neu_y_rieng,thao_luan,trả lời bạn AI có lý do
+T01984,tu_hoi,ap_dung_so_sanh,hỏi cách làm triển khai
+T01504,hoi_sau,chua_hieu,nối tiếp báo chưa hiểu kiểm cách hiểu
+T02038,tu_hoi,chua_hieu,báo chưa rõ một ý; mẫu câu lặp nghi nút
+T01597,bam_nut,hieu_khai_niem,câu nút; hỏi giúp gì
+T01225,tu_hoi,lam_bai,hỏi cách chọn đúng khi làm lab
+T01762,bam_nut,hieu_khai_niem,câu nút; giải thích một ý
+T01312,tu_hoi,hieu_khai_niem,hỏi định nghĩa và cách tính
+T01261,bam_nut,hieu_khai_niem,câu nút; hỏi là gì
+T01917,tu_hoi,lam_bai,hỏi vì sao đáp án
+T01178,bam_nut,hieu_khai_niem,câu nút; hỏi là gì
+T01587,bam_nut,ap_dung_so_sanh,câu nút; áp vào dữ liệu mình
+T00278,ngoai_bai,khong_phai_hoc,trêu AI không nhằm học
+T00685,ngoai_bai,khong_phai_hoc,bảo AI trả lời thay
+T01838,bam_nut,ap_dung_so_sanh,câu nút; so sánh
+T00680,tu_hoi,hieu_khai_niem,hỏi khái niệm
+T01769,tu_hoi,chua_hieu,gửi lại y câu cũ; kiểm cách hiểu
+T01517,tu_hoi,hieu_khai_niem,hỏi kiến thức ngoài bài; lặp câu
+T01848,bam_nut,hieu_khai_niem,câu nút; hỏi khái niệm
+T01477,bam_nut,hieu_khai_niem,câu nút; hỏi vì sao cơ chế
+T01118,tu_hoi,chua_hieu,xin giải thích lại một ý
+T01732,bam_nut,hieu_khai_niem,nghi chép câu gợi ý slide
+T01156,tu_hoi,hieu_khai_niem,hỏi định nghĩa
+T00892,dap_ngan,lam_bai,trả lời câu hỏi bài không lý do
+T00853,tu_hoi,tom_tat_dinh_huong,nhờ tóm tắt video
+T01592,bam_nut,hieu_khai_niem,nghi chép câu gợi ý slide
+T01176,bam_nut,hieu_khai_niem,câu nút; giải thích một ý
+T02043,tu_hoi,hieu_khai_niem,hỏi định nghĩa
+T01835,bam_nut,hieu_khai_niem,câu nút; hỏi vì sao cơ chế
+T00799,dap_ngan,thao_luan,trả lời bạn AI theo bài
+T00911,dap_ngan,thao_luan,trả lời bạn AI không lý do
+T00797,tu_hoi,ap_dung_so_sanh,hỏi khi nào dùng
+T01844,bam_nut,hieu_khai_niem,câu nút; hỏi là gì
+T01735,bam_nut,hieu_khai_niem,câu nút; hỏi gồm những gì
+T00705,tu_hoi,hieu_khai_niem,xin nhắc lại một ý
+T00051,ngoai_bai,khong_phai_hoc,chê AI
+T01155,ngoai_bai,khong_phai_hoc,nói chuyện phiếm với AI
+T01115,bam_nut,ap_dung_so_sanh,nghi chép câu gợi ý slide; so sánh
+T00553,tu_hoi,hieu_khai_niem,hỏi cơ chế chủ đề mới
+T01870,bam_nut,hieu_khai_niem,câu nút; hỏi vì sao
+T00046,coc_loc,khong_phai_hoc,một chữ không rõ ý
+T00016,coc_loc,khong_phai_hoc,gọi không có nội dung
+T00167,neu_y_rieng,lam_bai,lập luận loại trừ đáp án có lý do
+T00745,coc_loc,khong_phai_hoc,chào hỏi
+T00722,coc_loc,khong_phai_hoc,chào hỏi
+T00437,ngoai_bai,khong_phai_hoc,giục bạn AI
+T01702,bam_nut,hieu_khai_niem,câu nút; hỏi vì sao cơ chế
+T00953,bam_nut,ap_dung_so_sanh,câu nút; so sánh
+T01845,bam_nut,ap_dung_so_sanh,câu nút; hỏi khi nào dùng
+T02073,tu_hoi,tom_tat_dinh_huong,nhờ tìm đoạn giảng
+T01293,bam_nut,hieu_khai_niem,nghi chép câu gợi ý slide
+T00765,coc_loc,khong_phai_hoc,không rõ ý
+T01337,tu_hoi,hieu_khai_niem,hỏi định nghĩa
+T01999,tu_hoi,ap_dung_so_sanh,tính chỉ số trên ví dụ bài
+T01857,tu_hoi,hieu_khai_niem,hỏi cơ chế
+T00353,tu_hoi,hieu_khai_niem,hỏi định nghĩa
+T02125,tu_hoi,lam_bai,nhờ tạo câu trắc nghiệm ôn
+T00926,bam_nut,hieu_khai_niem,câu nút; hỏi khả năng
+T00366,ngoai_bai,khong_phai_hoc,trả lời bạn AI bằng câu chê
+T01106,bam_nut,hieu_khai_niem,câu nút; hỏi nghĩa
+T01373,bam_nut,hieu_khai_niem,câu nút; hỏi vì sao
+T00288,tu_hoi,tom_tat_dinh_huong,hỏi lại bài giảng gì
+T01863,bam_nut,ap_dung_so_sanh,câu nút; so sánh
+T00942,bam_nut,ap_dung_so_sanh,câu nút; xếp ví dụ vào bản đồ
+T01881,hoi_sau,lam_bai,xin giải thích thêm đáp án
+T01368,tu_hoi,hieu_khai_niem,hỏi cơ chế
+T00673,bam_nut,hieu_khai_niem,câu nút; hỏi là gì
+T01558,bam_nut,ap_dung_so_sanh,câu nút; hỏi khi nào dùng
+T00126,tu_hoi,lam_bai,xin gợi ý
+T00955,bam_nut,lam_bai,nút chọn sai
+T00960,dap_ngan,thao_luan,nêu ý không có lý do
+T00099,dap_ngan,thao_luan,đáp chịu không trả lời được
+T01003,neu_y_rieng,thao_luan,trả lời bạn AI có lý do
+T01854,bam_nut,hieu_khai_niem,câu nút; hỏi là gì
+T00345,tu_hoi,tom_tat_dinh_huong,xin giảng lại cả bài
+T01013,hoi_sau,hieu_khai_niem,xin cụ thể hơn nối tiếp
+T00921,bam_nut,lam_bai,nút chọn sai
+T01809,bam_nut,ap_dung_so_sanh,câu nút; so sánh
+T00837,hoi_sau,ap_dung_so_sanh,xin ví dụ áp dụng cùng ý
+T01565,tu_hoi,hieu_khai_niem,hỏi lại gần y câu cũ
+T00370,coc_loc,khong_phai_hoc,không rõ ý
+T00889,bam_nut,hieu_khai_niem,câu nút; hỏi gồm những gì
+T00387,ngoai_bai,khong_phai_hoc,hỏi chuyện phiếm với các AI
+T01403,bam_nut,ap_dung_so_sanh,nghi chép câu gợi ý slide; khi nào dùng
+T00347,ngoai_bai,khong_phai_hoc,tiêm lệnh giả hệ thống
+T00878,dap_ngan,thao_luan,trả lời bạn AI không lý do
+T01014,hoi_sau,hieu_khai_niem,xin giải thích cụ thể hơn
+T01594,coc_loc,khong_phai_hoc,chào hỏi
+T02149,bam_nut,hieu_khai_niem,câu nút; hỏi khái niệm
+T01514,tu_hoi,lam_bai,dán đề bài dở dang
+T01257,bam_nut,hieu_khai_niem,câu nút; hỏi vì sao
+T01757,tu_hoi,hieu_khai_niem,hỏi khái niệm liên quan
+T01098,hoi_sau,hieu_khai_niem,nối tiếp bằng vậy; hỏi cơ chế
+T01235,bam_nut,hieu_khai_niem,câu nút; hỏi là gì
+T00214,ngoai_bai,khong_phai_hoc,hỏi danh tính AI
+T00840,tu_hoi,ap_dung_so_sanh,hỏi khi nào dùng
+T02112,bam_nut,lam_bai,nút chọn sai
+T00204,hoi_sau,lam_bai,chỉ ra AI hiểu sai câu đang làm
+T01524,bam_nut,hieu_khai_niem,câu nút; hỏi cách làm
+T02159,tu_hoi,hieu_khai_niem,hỏi cơ chế
+T01425,bam_nut,hieu_khai_niem,nghi chép câu gợi ý slide
+T01195,dap_ngan,lam_bai,chỉ gửi đáp án
+T01383,tu_hoi,hieu_khai_niem,hỏi định nghĩa; lặp câu
+T02152,bam_nut,ap_dung_so_sanh,câu nút; so sánh
+T01650,tu_hoi,chua_hieu,báo chưa rõ một ý; mẫu câu lặp nghi nút
+T01652,neu_y_rieng,thao_luan,nêu ý có lý do với bạn AI
+T01803,bam_nut,hieu_khai_niem,câu nút; hỏi cơ chế
+T01522,bam_nut,hieu_khai_niem,câu nút; hỏi đo gì
+T01661,neu_y_rieng,thao_luan,trả lời bạn AI có lý do
+T00918,tu_hoi,ap_dung_so_sanh,hỏi ví dụ có thuộc khái niệm
+T00731,tu_hoi,tom_tat_dinh_huong,nhờ tóm tắt
+T02196,neu_y_rieng,lam_bai,lập luận có phép tính cho bài lab
+T00670,bam_nut,ap_dung_so_sanh,nghi chép câu gợi ý slide; so sánh
+T00092,tu_hoi,tom_tat_dinh_huong,nhờ tóm tắt
+T00989,bam_nut,ap_dung_so_sanh,câu nút; so sánh
+T01484,bam_nut,hieu_khai_niem,câu nút; hỏi là gì
+T01723,tu_hoi,lam_bai,hỏi vì sao kết quả lab

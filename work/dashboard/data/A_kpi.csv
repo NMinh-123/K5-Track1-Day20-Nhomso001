@@ -1,0 +1,7 @@
+the,con_so,dinh_nghia_va_mau_so,loai
+North Star · học xong bài của một ngày học,39 người,tuần 16–22/11 = 19.2% người hoạt động tuần đó (tuần 9–15/11: 12.2%) xong = xem hết ≥1 video của ngày học N + ≥1 tin tự viết/trả lời bạn AI ở ngày học N,outcome
+Xem hết video,"37,8%","1.862/4.930 cặp người × video đã mở · phát ≥90% độ dài, gộp trùng, bỏ lần gửi bị nhảy (luật N3) · dùng video_ended sẽ ra 40,1%",outcome
+Activation trong 7 ngày,"13,1%","70/533 người: học xong ≥1 ngày học trong 7 ngày từ dấu vết đầu tiên (chỉ xem hết video, chưa tự xử lý: 30,0%) · bắt đầu ≤ 23/11",outcome
+Quay lại kỳ 1 (ngày học 6–10),"33,4%","115/344 người đợt 11 đã học ngày học 1–5 · kỳ 2 (ngày học 11–15): 18,0% học = phát video >0s hoặc tự viết tin ở ngày học đó",outcome
+Dùng trợ giảng AI (tự viết),"29,8%","175/588 người hoạt động 07/10–30/11 · KHÔNG tính tin bấm nút (tính cả nút: 34,9%)",output
+Canh chừng · tin bấm nút,"32,2%",526/1.636 tin gửi AI là câu app tự điền · hỏi lại cùng câu: 26/219 đẩy North Star bằng nút sẽ làm số này tăng mà người học không chủ động hơn,guardrail

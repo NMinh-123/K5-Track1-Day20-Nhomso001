@@ -2,8 +2,8 @@
 
 | | Họ tên | GitHub |
 |---|---|---|
-| Người 1 | Hoàng Nhật Minh (2A202603992) | |
-| Người 2 | | |
+| Người 1 | Hoàng Nhật Minh (2A202603992) | [NMinh-123](https://github.com/NMinh-123) |
+| Người 2 | Đào Hồng Thắng (2A202604076) | [myblue-ai](https://github.com/myblue-ai) |
 
 ## Ai làm phần nào
 

@@ -1,0 +1,97 @@
+{
+ "active": 588,
+ "accounts_kept": 2035,
+ "pairs": 4930,
+ "pairs_done": 1862,
+ "viewers": 583,
+ "viewers_done1": 185,
+ "msgs": 1636,
+ "msgs_btn": 526,
+ "ai_users_self": 175,
+ "ai_users_any": 205,
+ "pn_started": 1064,
+ "pn_video_done": 520,
+ "pn_core": 157,
+ "people_core": 95,
+ "nov_core": 156,
+ "nov_core_ontime": 114,
+ "act7_core": 70,
+ "act7_video": 160,
+ "act_cohort": 533,
+ "eng_days_done_median_viewers": 0.0,
+ "eng_days_done_mean_viewers": 0.89,
+ "breadth": {
+  "0": 153,
+  "1": 274,
+  "2": 142,
+  "3": 19
+ },
+ "ret_cohort": 344,
+ "ret_ky1": 115,
+ "ret_ky2": 62,
+ "n5_ret_sess2": 326,
+ "n5_ret_days2": 398,
+ "n5_ret_sessday2": 284,
+ "n5_has_session": 572,
+ "n5_sess_ge2_but_1day": 22,
+ "n5_days_ge2_no_sess2": 94,
+ "n5_sess_per_day_median": 1.0,
+ "n5_sess_per_day_p90": 2.0,
+ "n5_cohort_week": 437,
+ "n5_ret_w1_days": 161,
+ "n5_ret_w1_sess": 100,
+ "nb_open": 113,
+ "nb_write": 25,
+ "nb_rev": 24,
+ "nb_rewrite": 15,
+ "active_post": 314,
+ "nb_open_in_post": 113,
+ "nb_write_in_post": 25,
+ "nb_peak_day": "2026-11-27",
+ "nb_peak_open": 45,
+ "nb_open_events": 485,
+ "h3": {
+  "viet=False,mo=False": [
+   2271,
+   44.3
+  ],
+  "viet=False,mo=True": [
+   1159,
+   44.5
+  ],
+  "viet=True,mo=True": [
+   318,
+   43.7
+  ]
+ },
+ "h1": {
+  "chi_tu_hoi": {
+   "cap": 1791,
+   "nguoi": 134,
+   "pct": 48.4
+  },
+  "khong_tu_viet": {
+   "cap": 2449,
+   "nguoi": 409,
+   "pct": 26.0
+  },
+  "tra_loi_ban_AI": {
+   "cap": 690,
+   "nguoi": 40,
+   "pct": 51.9
+  }
+ },
+ "h2_self_pos0": [
+  185,
+  1110
+ ],
+ "btn_only_users": 30,
+ "btn_users": 99,
+ "btn_then_self": 62,
+ "repeat_q": [
+  26,
+  219
+ ],
+ "lat_p90_s": 4.7,
+ "lat_med_s": 2.4
+}
