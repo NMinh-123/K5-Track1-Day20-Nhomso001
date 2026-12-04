@@ -1,5 +1,7 @@
 # Độ khớp (Chặng 3)
 
+> Tính bằng [`work/analysis/agreement.py`](../analysis/agreement.py): đọc 3 cột nhãn trên phiếu `data/hand_label_sheet.csv` và file model `model_handsheet_v1.csv`, `model_handsheet_v2.csv` (cột `ma_tin,nhan_A`). Nửa **sửa prompt là stt 1–15**, nửa **chấm lại là stt 16–30**. Script in sẵn bảng markdown để dán vào đây.
+
 | So sánh | Khớp / 30 | % |
 |---|---|---|
 | Người 1 với người 2 (trước khi chốt) | | |

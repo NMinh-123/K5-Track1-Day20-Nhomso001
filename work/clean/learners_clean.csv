@@ -1,0 +1,2116 @@
+ma_hv,nhom_lop,noi_bo,khong_ghi,thu_he_thong,co_dau_vet,giu
+HV004179,2B,False,False,False,False,True
+HV004AC8,3B,False,False,False,False,True
+HV00BEA9,2B,False,False,False,False,True
+HV00DDE1,3B,False,False,False,False,True
+HV010635,3B,False,False,False,False,True
+HV01130A,2A,False,False,False,False,True
+HV0179CA,2A,False,False,False,False,True
+HV01A7DB,3A,False,False,False,False,True
+HV01A994,3B,False,False,False,False,True
+HV020CA5,3A,False,False,False,True,True
+HV022B69,3B,False,False,False,True,True
+HV032DA3,2A,False,False,False,False,True
+HV03683A,3B,False,False,False,False,True
+HV037113,2B,False,False,False,True,True
+HV0393E7,3A,False,False,False,False,True
+HV03AE6D,3B,False,False,False,False,True
+HV03BF5A,3B,False,False,False,False,True
+HV03C24B,3A,False,False,False,False,True
+HV043BEC,2A,False,False,False,False,True
+HV0448FC,3A,False,False,False,False,True
+HV046BE9,3A,False,False,False,False,True
+HV0504B4,3A,False,False,False,False,True
+HV055208,3A,False,False,False,False,True
+HV0573D9,3B,False,False,False,True,True
+HV05E29F,2A,False,False,False,False,True
+HV06D24A,3A,False,False,False,False,True
+HV06E662,2B,False,False,False,False,True
+HV070744,2A,False,False,False,False,True
+HV0727D1,3B,False,False,False,False,True
+HV074C67,3A,False,False,False,False,True
+HV07AAE2,3B,False,False,False,False,True
+HV07F2AF,3B,False,False,False,False,True
+HV0818BF,2B,False,False,False,False,True
+HV08647D,3B,False,False,False,False,True
+HV089AE8,3B,False,False,False,False,True
+HV08B96C,3B,False,False,False,False,True
+HV08DC36,2B,False,False,False,False,True
+HV08DEA1,3B,False,False,False,False,True
+HV08FD6F,3B,False,False,False,False,True
+HV0A188D,2B,False,False,False,False,True
+HV0A7793,3B,False,False,False,False,True
+HV0AC9A9,2A,False,False,False,False,True
+HV0AD98C,3A,False,False,False,True,True
+HV0ADA10,labcoach-k3,True,False,False,False,False
+HV0AE596,2A,False,False,False,False,True
+HV0B1A11,3A,False,False,False,False,True
+HV0B2E93,3A,False,False,False,False,True
+HV0B6642,2A,False,False,False,False,True
+HV0BB84A,2B,False,False,False,False,True
+HV0BDED9,3B,False,False,False,True,True
+HV0C00AB,3B,False,False,False,False,True
+HV0C16AD,2B,False,False,False,False,True
+HV0C98F2,2A,False,False,False,False,True
+HV0D2303,3A,False,False,False,False,True
+HV0D9337,labcoach-k3,True,False,False,False,False
+HV0DE2B2,3A,False,False,False,False,True
+HV0E5262,2B,False,False,False,False,True
+HV0E5CE2,3A,False,False,False,True,True
+HV0EB114,3B,False,False,False,False,True
+HV0F5D41,3B,False,False,False,False,True
+HV0FF096,3A,False,False,False,True,True
+HV0FFD95,2A,False,False,False,False,True
+HV0FFDBA,3B,False,False,False,True,True
+HV105665,3A,False,False,False,False,True
+HV10A211,2B,False,False,False,False,True
+HV10CBCC,2A,False,False,False,False,True
+HV11B9E8,dev,True,False,False,True,False
+HV11E37A,3A,False,False,False,False,True
+HV11F2B9,3A,False,False,False,False,True
+HV11F72A,3A,False,False,False,False,True
+HV124E03,3B,False,False,False,False,True
+HV124FF2,3B,False,False,False,False,True
+HV125A29,3A,False,False,False,True,True
+HV12C726,3A,False,False,False,False,True
+HV1306FE,2A,False,False,False,False,True
+HV13556B,labcoach-k3,True,False,False,False,False
+HV13CCFB,2A,False,False,False,False,True
+HV13D6F2,3A,False,False,False,False,True
+HV13E613,3B,False,False,False,False,True
+HV1407D4,2A,False,False,False,False,True
+HV149005,labcoach-k3,True,False,False,False,False
+HV14F2B4,2B,False,False,False,False,True
+HV152D24,3A,False,False,False,True,True
+HV158D94,3A,False,False,False,False,True
+HV159BDE,2B,False,False,False,False,True
+HV15A73B,3A,False,False,False,False,True
+HV1602A3,3B,False,False,False,True,True
+HV1686EA,2B,False,False,False,False,True
+HV16872D,3B,False,False,False,False,True
+HV16E719,3B,False,False,False,False,True
+HV16EF56,2B,False,False,False,False,True
+HV16F881,3B,False,False,False,False,True
+HV18490D,3B,False,False,False,False,True
+HV18C466,3A,False,False,False,True,True
+HV18CEE4,3A,False,False,False,True,True
+HV18CF49,3A,False,False,False,True,True
+HV18D390,3B,False,False,False,False,True
+HV18E775,3A,False,False,False,False,True
+HV199A7C,3A,False,False,False,False,True
+HV1A2A9C,2B,False,False,False,False,True
+HV1A326C,3A,False,False,False,False,True
+HV1A3771,3B,False,False,False,False,True
+HV1A4BF9,3B,False,False,False,False,True
+HV1AC6A5,3B,False,False,False,False,True
+HV1B8891,3B,False,False,False,False,True
+HV1B982A,3A,False,False,False,False,True
+HV1B9ECA,3B,False,False,False,False,True
+HV1BC475,3B,False,False,False,False,True
+HV1C40CD,2A,False,False,False,False,True
+HV1C414D,2A,False,False,False,False,True
+HV1C6147,3B,False,False,False,False,True
+HV1C99F4,3A,False,False,False,False,True
+HV1CE2B5,3B,False,False,False,False,True
+HV1CE450,3B,False,False,False,False,True
+HV1CFA54,2B,False,False,False,False,True
+HV1D59CF,2A,False,False,False,False,True
+HV1D8620,2A,False,False,False,False,True
+HV1D8636,3A,False,False,False,True,True
+HV1D9345,3B,False,False,False,False,True
+HV1D9B0E,2B,False,False,False,False,True
+HV1DE8FB,3A,False,False,False,True,True
+HV1E2EF0,3A,False,False,False,False,True
+HV1E6E6B,2A,False,False,False,False,True
+HV1EB010,3A,False,False,False,False,True
+HV1EF9E8,3B,False,False,False,True,True
+HV1F279C,3B,False,False,False,False,True
+HV1F3E47,3A,False,False,False,False,True
+HV1F68DA,3B,False,False,False,False,True
+HV1F7B47,3B,False,False,False,False,True
+HV1F8075,2A,False,False,False,False,True
+HV1FBAB2,3A,False,False,False,True,True
+HV1FE3E2,2B,False,False,False,False,True
+HV200304,3A,False,False,False,False,True
+HV208839,3B,False,False,False,True,True
+HV208FA9,labcoach-k3,True,False,False,False,False
+HV20ACBA,2B,False,False,False,False,True
+HV20AD8D,3B,False,False,False,False,True
+HV20D941,3B,False,False,False,False,True
+HV20E512,3B,False,False,False,False,True
+HV20F49D,3B,False,False,False,True,True
+HV21024D,3A,False,False,False,False,True
+HV210539,3A,False,False,False,True,True
+HV21101C,2A,False,False,False,False,True
+HV211141,3B,False,False,False,False,True
+HV2141A4,3A,False,False,False,True,True
+HV21E150,2A,False,False,False,False,True
+HV2223FA,3B,False,False,False,True,True
+HV224BD8,2B,False,False,False,False,True
+HV2260B3,3B,False,False,False,False,True
+HV229051,3A,False,False,False,False,True
+HV239632,3B,False,False,False,True,True
+HV23A1FE,3A,False,False,False,False,True
+HV243A96,2B,False,False,False,False,True
+HV244BE4,3A,False,False,False,False,True
+HV249619,2B,False,False,False,False,True
+HV24A58A,3A,False,False,False,True,True
+HV24DB78,2B,False,False,False,False,True
+HV2525A8,2A,False,False,False,False,True
+HV255148,2A,False,False,False,False,True
+HV25B815,2A,False,False,False,False,True
+HV25C89E,2B,False,False,False,False,True
+HV25EA08,2B,False,False,False,False,True
+HV263AE4,2B,False,False,False,False,True
+HV26F0B3,2A,False,False,False,False,True
+HV27048A,3B,False,False,False,False,True
+HV2717B5,2B,False,False,False,False,True
+HV2837F9,3B,False,False,False,True,True
+HV284422,2B,False,False,False,False,True
+HV2882D6,2A,False,False,False,False,True
+HV2896CC,3B,False,False,False,False,True
+HV28BA32,3B,False,False,False,True,True
+HV28F908,3A,False,False,False,False,True
+HV298C9A,2B,False,False,False,False,True
+HV2A0CE3,2A,False,False,False,False,True
+HV2A3A9B,3B,False,False,False,False,True
+HV2A96F8,3A,False,False,False,True,True
+HV2B02CF,3A,False,False,False,False,True
+HV2B8028,3B,False,False,False,False,True
+HV2BE450,3B,False,False,False,False,True
+HV2C22DC,3A,False,False,False,False,True
+HV2C4E5B,2B,False,False,False,False,True
+HV2C7F72,3A,False,False,False,False,True
+HV2CDF65,2A,False,False,False,False,True
+HV2CFC04,2A,False,False,False,False,True
+HV2D8775,3A,False,False,False,False,True
+HV2DBF27,2A,False,False,False,False,True
+HV2DF261,3B,False,False,False,True,True
+HV2E7195,3B,False,False,False,False,True
+HV2E8B61,3A,False,False,False,False,True
+HV2EDFB3,labcoach-k3,True,False,False,False,False
+HV2F37C5,2A,False,False,False,False,True
+HV2F3831,2B,False,False,False,False,True
+HV2F40DC,3A,False,False,False,False,True
+HV2FA038,3A,False,False,False,False,True
+HV2FD252,3A,False,False,False,False,True
+HV2FEBDB,3B,False,False,False,False,True
+HV30D648,3A,False,False,False,True,True
+HV30F4C3,2A,False,False,False,False,True
+HV30F947,3A,False,False,False,False,True
+HV316339,2A,False,False,False,False,True
+HV31963A,3A,False,False,False,False,True
+HV31D44F,3B,False,False,False,False,True
+HV31D619,3B,False,False,False,False,True
+HV31E4D5,2A,False,False,False,False,True
+HV31FD8B,3B,False,False,False,False,True
+HV321E7E,3A,False,False,False,True,True
+HV326B19,2A,False,False,False,False,True
+HV32A834,2B,False,False,False,False,True
+HV32ECFA,3B,False,False,False,False,True
+HV32FC35,3A,False,False,False,False,True
+HV332EC0,2B,False,False,False,False,True
+HV333259,3A,False,False,False,False,True
+HV33C116,2B,False,False,False,False,True
+HV33E71F,3B,False,False,False,False,True
+HV341CA0,3A,False,False,False,False,True
+HV345E18,2A,False,False,False,False,True
+HV348AE2,3B,False,False,False,False,True
+HV34F8F3,2A,False,False,False,False,True
+HV353840,labcoach-k3,True,False,False,False,False
+HV359044,3B,False,False,False,False,True
+HV359F89,2A,False,False,False,False,True
+HV35B2B1,3A,False,False,False,False,True
+HV35B980,3A,False,False,False,False,True
+HV35BB7A,2B,False,False,False,False,True
+HV36476F,3A,False,False,False,True,True
+HV3668C6,2A,False,False,False,False,True
+HV370D7C,2A,False,False,False,False,True
+HV37514E,3A,False,False,False,False,True
+HV378BE4,3A,False,False,False,False,True
+HV37A713,2A,False,False,False,False,True
+HV37C4EC,2B,False,False,False,False,True
+HV37F675,3A,False,False,False,True,True
+HV385277,3B,False,False,False,False,True
+HV389747,2A,False,False,False,False,True
+HV393250,3A,False,False,False,False,True
+HV397651,3A,False,False,False,False,True
+HV39885D,3B,False,False,False,False,True
+HV398A10,3A,False,False,False,False,True
+HV399224,3B,False,False,False,False,True
+HV39C403,3A,False,False,False,True,True
+HV39D5C9,3A,False,False,False,True,True
+HV39E114,3A,False,False,False,True,True
+HV39F175,3B,False,False,False,False,True
+HV39F3B2,3B,False,False,False,False,True
+HV3A20C1,3A,False,False,False,True,True
+HV3A4714,3A,False,False,False,False,True
+HV3A97C8,dev,True,False,False,True,False
+HV3AA0DE,3A,False,False,False,False,True
+HV3ACF65,3A,False,False,False,False,True
+HV3AE43C,2B,False,False,False,False,True
+HV3AF2B4,3B,False,False,False,True,True
+HV3AFC39,3B,False,False,False,False,True
+HV3B0045,3A,False,False,False,False,True
+HV3B7840,2A,False,False,False,False,True
+HV3BA42E,2B,False,False,False,False,True
+HV3BCA97,3B,False,False,False,True,True
+HV3BD8A3,2B,False,False,False,False,True
+HV3C30FC,3B,False,False,False,False,True
+HV3C8FB9,3A,False,False,False,False,True
+HV3C9FAD,2A,False,False,False,False,True
+HV3CAF67,2B,False,False,False,False,True
+HV3D0DC3,3B,False,False,False,False,True
+HV3D33BA,3B,False,False,False,False,True
+HV3DC90B,3B,False,False,False,False,True
+HV3DCDBF,3B,False,False,False,False,True
+HV3DE66D,3B,False,False,False,False,True
+HV3ED8F7,3A,False,False,False,False,True
+HV3F492F,2B,False,False,False,False,True
+HV401BB9,3A,False,False,False,False,True
+HV4027FD,3B,False,False,False,False,True
+HV405C1F,2B,False,False,False,False,True
+HV4075CA,2A,False,False,False,False,True
+HV407BA0,3A,False,False,False,False,True
+HV40DEDD,3B,False,False,False,False,True
+HV4155F1,3A,False,False,False,True,True
+HV41743F,2A,False,False,False,False,True
+HV418184,3B,False,False,False,False,True
+HV41D068,2A,False,False,False,False,True
+HV41EEE4,3B,False,False,False,False,True
+HV41FF64,2B,False,False,False,False,True
+HV422245,3A,False,False,False,True,True
+HV42A230,3A,False,False,False,True,True
+HV42D8BE,3A,False,False,False,False,True
+HV434058,3A,False,False,False,True,True
+HV4347DD,2A,False,False,False,False,True
+HV435B43,2A,False,False,False,False,True
+HV436851,3B,False,False,False,False,True
+HV4373FD,2A,False,False,False,False,True
+HV43743A,2A,False,False,False,False,True
+HV43C248,3B,False,False,False,False,True
+HV45564D,2A,False,False,False,False,True
+HV457E5C,3B,False,False,False,False,True
+HV45A5A7,3B,False,False,False,True,True
+HV45D8A7,3A,False,False,False,False,True
+HV45FBD5,3B,False,False,False,False,True
+HV467B2F,2A,False,False,False,False,True
+HV46F536,3B,False,False,False,False,True
+HV47279C,3A,False,False,False,True,True
+HV474663,3B,False,False,False,False,True
+HV47CDBA,3B,False,False,False,False,True
+HV47E5A7,3B,False,False,False,False,True
+HV47EC57,3B,False,False,False,False,True
+HV4811A9,3B,False,False,False,False,True
+HV4824F6,3A,False,False,False,False,True
+HV48533B,2B,False,False,False,False,True
+HV486AC2,3A,False,False,False,True,True
+HV489F6B,2B,False,False,False,False,True
+HV48B7FE,2B,False,False,False,False,True
+HV492A32,3A,False,False,False,True,True
+HV4946E1,3A,False,False,False,True,True
+HV494FD9,3A,False,False,False,False,True
+HV49E41F,3B,False,False,False,False,True
+HV49F520,3B,False,False,False,True,True
+HV4A639C,3A,False,False,False,False,True
+HV4A753B,3A,False,False,False,False,True
+HV4B02AF,3B,False,False,False,True,True
+HV4B07B8,3A,False,False,False,False,True
+HV4BB72D,3B,False,False,False,False,True
+HV4C44E2,3A,False,False,False,False,True
+HV4C773A,3B,False,False,False,False,True
+HV4CA501,3A,False,False,False,False,True
+HV4CC7FA,2B,False,False,False,False,True
+HV4D739C,3A,False,False,False,True,True
+HV4DAEBC,3A,False,False,False,True,True
+HV4DDDF4,3A,False,False,False,True,True
+HV4DE2D0,2B,False,False,False,False,True
+HV4E0C69,3B,False,False,False,False,True
+HV4EFB5E,3B,False,False,False,False,True
+HV4F12CB,3A,False,False,False,False,True
+HV4F79D5,3A,False,False,False,False,True
+HV50208E,2B,False,False,False,False,True
+HV502BDA,2A,False,False,False,False,True
+HV5043F6,2A,False,False,False,False,True
+HV50F3A0,3A,False,False,False,False,True
+HV512FD1,2A,False,False,False,False,True
+HV522B44,2A,False,False,False,False,True
+HV52C2D9,3A,False,False,False,True,True
+HV531ED0,2B,False,False,False,False,True
+HV532F03,2B,False,False,False,False,True
+HV537F2A,2B,False,False,False,False,True
+HV5380A2,3A,False,False,False,False,True
+HV549658,3B,False,False,False,False,True
+HV54EC3C,2B,False,False,False,False,True
+HV55120D,2A,False,False,False,False,True
+HV55431E,3A,False,False,False,True,True
+HV55B528,2A,False,False,False,False,True
+HV5681AD,3B,False,False,False,False,True
+HV56D4C1,3A,False,False,False,False,True
+HV583DC9,3A,False,False,False,True,True
+HV589351,2B,False,False,False,False,True
+HV58AB6A,3A,False,False,False,True,True
+HV594199,3A,False,False,False,False,True
+HV597BFB,labcoach-k3,True,False,False,False,False
+HV597F62,3B,False,False,False,False,True
+HV5A3262,3B,False,False,False,False,True
+HV5A83C9,3A,False,False,False,False,True
+HV5AFB50,3B,False,False,False,False,True
+HV5BB76D,3B,False,False,False,False,True
+HV5CB493,3B,False,False,False,False,True
+HV5DC571,2B,False,False,False,False,True
+HV5DE192,3B,False,False,False,False,True
+HV5E37E5,3A,False,False,False,False,True
+HV5E845D,3B,False,False,False,False,True
+HV5EBA31,3B,False,False,False,False,True
+HV5EDE8F,3B,False,False,False,False,True
+HV5F8DC3,3A,False,False,False,True,True
+HV5FA414,3A,False,False,False,True,True
+HV5FF8EC,3A,False,False,False,True,True
+HV6035CB,2B,False,False,False,False,True
+HV606C28,2A,False,False,False,False,True
+HV607B5B,2B,False,False,False,False,True
+HV60826A,3A,False,False,False,False,True
+HV610FA9,2B,False,False,False,False,True
+HV61BA76,3B,False,False,False,False,True
+HV620F25,3B,False,False,False,True,True
+HV627DA5,2B,False,False,False,False,True
+HV62C385,3A,False,False,False,False,True
+HV633B52,3A,False,False,False,False,True
+HV637200,labcoach-k3,True,False,False,False,False
+HV638FA9,2A,False,False,False,False,True
+HV6414FC,3A,False,False,False,False,True
+HV64B2A1,3B,False,False,False,True,True
+HV653564,3B,False,False,False,False,True
+HV655799,labcoach-k3,True,False,False,False,False
+HV65824D,2A,False,False,False,False,True
+HV65A9F3,2B,False,False,False,False,True
+HV65B2D8,3A,False,False,False,True,True
+HV663281,3B,False,False,False,False,True
+HV665A09,3B,False,False,False,False,True
+HV666475,3B,False,False,False,False,True
+HV669A20,3A,False,False,False,True,True
+HV669EB7,2B,False,False,False,False,True
+HV66A648,3A,False,False,False,False,True
+HV6763CD,3B,False,False,False,False,True
+HV678124,2A,False,False,False,False,True
+HV67B6E7,2B,False,False,False,False,True
+HV67BC01,2A,False,False,False,False,True
+HV67D1D7,3B,False,False,False,True,True
+HV67F0E5,2B,False,False,False,False,True
+HV68E3F0,2B,False,False,False,False,True
+HV692570,3A,False,False,False,True,True
+HV69478F,2A,False,False,False,False,True
+HV698615,2A,False,False,False,False,True
+HV69D281,3A,False,False,False,True,True
+HV69EF2C,3B,False,False,False,False,True
+HV6AD1F3,2B,False,False,False,False,True
+HV6AF1E4,3A,False,False,False,False,True
+HV6B1E0C,2A,False,False,False,False,True
+HV6B62B3,3B,False,False,False,False,True
+HV6B6D82,3B,False,False,False,False,True
+HV6BFE1A,3B,False,False,False,False,True
+HV6C524E,3A,False,False,False,False,True
+HV6C7D30,3B,False,False,False,False,True
+HV6CA456,2A,False,False,False,False,True
+HV6CBF8B,2A,False,False,False,False,True
+HV6CF395,3B,False,False,False,False,True
+HV6DCDA4,3A,False,False,False,True,True
+HV6DDAEE,3B,False,False,False,False,True
+HV6E54FC,3B,False,False,False,False,True
+HV6EAB95,2B,False,False,False,False,True
+HV6F26B2,3B,False,False,False,False,True
+HV6F7CF1,3B,False,False,False,False,True
+HV6FD5D7,2A,False,False,False,False,True
+HV6FEC1A,3B,False,False,False,True,True
+HV71130C,2A,False,False,False,False,True
+HV714AFE,3B,False,False,False,False,True
+HV717816,3A,False,False,False,True,True
+HV71E85E,2A,False,False,False,False,True
+HV725791,2A,False,False,False,False,True
+HV728470,3B,False,False,False,False,True
+HV72AEA5,3A,False,False,False,False,True
+HV730668,3A,False,False,False,True,True
+HV73102A,2B,False,False,False,False,True
+HV7376A6,3B,False,False,False,False,True
+HV73A392,3A,False,False,False,True,True
+HV73AC64,3B,False,False,False,False,True
+HV73BE29,2B,False,False,False,False,True
+HV73CB6B,2B,False,False,False,False,True
+HV7449CD,3A,False,False,False,True,True
+HV74F955,2B,False,False,False,False,True
+HV74FDB8,3A,False,False,False,True,True
+HV75078E,3B,False,False,False,False,True
+HV758042,3B,False,False,False,True,True
+HV75B331,3A,False,False,False,False,True
+HV75B7A0,3A,False,False,False,False,True
+HV75E207,2A,False,False,False,False,True
+HV7640FD,3B,False,False,False,False,True
+HV76BD22,3B,False,False,False,False,True
+HV777AF0,3A,False,False,False,False,True
+HV77A0D5,3B,False,False,False,True,True
+HV77BE8A,2A,False,False,False,False,True
+HV77C4A5,3A,False,False,False,False,True
+HV781F46,3B,False,False,False,False,True
+HV788E98,3B,False,False,False,True,True
+HV789355,labcoach-k3,True,False,False,False,False
+HV78BE67,3B,False,False,False,False,True
+HV78EFA5,2B,False,False,False,False,True
+HV78FBA6,3A,False,False,False,False,True
+HV797D8B,3B,False,False,False,False,True
+HV799AB3,3A,False,False,False,False,True
+HV799DC0,3A,False,False,False,False,True
+HV7A0843,3A,False,False,False,False,True
+HV7A2F28,2B,False,False,False,False,True
+HV7A4F62,3B,False,False,False,False,True
+HV7A5EDA,2A,False,False,False,False,True
+HV7A9188,2A,False,False,False,False,True
+HV7AA726,3A,False,False,False,True,True
+HV7AB569,2B,False,False,False,False,True
+HV7AED6E,3B,False,False,False,False,True
+HV7AF526,2B,False,False,False,False,True
+HV7B596D,3A,False,False,False,False,True
+HV7B6B9A,2B,False,False,False,False,True
+HV7B872C,3A,False,False,False,False,True
+HV7B98E3,2A,False,False,False,False,True
+HV7BDF51,3B,False,False,False,False,True
+HV7C70C0,2A,False,False,False,False,True
+HV7C7BEF,3B,False,False,False,False,True
+HV7CC034,2A,False,False,False,False,True
+HV7D6EB2,2B,False,False,False,False,True
+HV7DB334,2B,False,False,False,False,True
+HV7E0A8B,2A,False,False,False,False,True
+HV7E33DB,2A,False,False,False,False,True
+HV7EB237,3A,False,False,False,False,True
+HV7F0604,3A,False,False,False,False,True
+HV7F0FF2,2B,False,False,False,False,True
+HV7F66AD,3A,False,False,False,False,True
+HV7FA9C8,2B,False,False,False,False,True
+HV8033D2,3A,False,False,False,False,True
+HV805D0D,3A,False,False,False,False,True
+HV812B04,2B,False,False,False,False,True
+HV819452,2A,False,False,False,False,True
+HV81BD00,3A,False,False,False,False,True
+HV81C6B1,3B,False,False,False,False,True
+HV81E50F,3B,False,False,False,False,True
+HV8218E2,3A,False,False,False,True,True
+HV82210A,3B,False,False,False,False,True
+HV828F83,3B,False,False,False,False,True
+HV829BF1,3A,False,False,False,False,True
+HV8303D9,3B,False,False,False,True,True
+HV838B36,3B,False,False,False,False,True
+HV84F3A9,3B,False,False,False,False,True
+HV84F690,3A,False,False,False,False,True
+HV8529B5,3A,False,False,False,False,True
+HV85A712,3A,False,False,False,True,True
+HV860E44,3A,False,False,False,False,True
+HV8625E4,3B,False,False,False,False,True
+HV863A0B,3B,False,False,False,False,True
+HV8643D9,3B,False,False,False,False,True
+HV86BDE0,labcoach-k3,True,False,False,False,False
+HV86C1FD,3A,False,False,False,False,True
+HV86C695,3B,False,False,False,False,True
+HV86CC5B,labcoach-k3,True,False,False,False,False
+HV86DC45,2B,False,False,False,False,True
+HV86E961,3B,False,False,False,False,True
+HV86FA09,3B,False,False,False,False,True
+HV879F70,3B,False,False,False,False,True
+HV87A79E,3B,False,False,False,False,True
+HV87F6A4,3A,False,False,False,False,True
+HV882311,2A,False,False,False,False,True
+HV8921AA,3A,False,False,False,True,True
+HV8957E8,2A,False,False,False,False,True
+HV89884D,3A,False,False,False,True,True
+HV899C14,3B,False,False,False,False,True
+HV89A10C,3B,False,False,False,False,True
+HV89A974,3A,False,False,False,False,True
+HV89BEA3,2B,False,False,False,False,True
+HV89E645,3B,False,False,False,False,True
+HV8A28E1,3A,False,False,False,False,True
+HV8A3A8F,3B,False,False,False,False,True
+HV8A6D6D,3A,False,False,False,False,True
+HV8B1904,3B,False,False,False,False,True
+HV8C37F5,3A,False,False,False,False,True
+HV8C589C,3B,False,False,False,False,True
+HV8C70A6,2A,False,False,False,False,True
+HV8CA70E,3A,False,False,False,True,True
+HV8CC743,2B,False,False,False,False,True
+HV8D12D1,3B,False,False,False,True,True
+HV8D2F04,2B,False,False,False,False,True
+HV8D51A2,3B,False,False,False,False,True
+HV8D51E8,3A,False,False,False,False,True
+HV8D9AE5,2B,False,False,False,False,True
+HV8DA0A5,3A,False,False,False,False,True
+HV8DE030,3B,False,False,False,False,True
+HV8E3A57,2B,False,False,False,False,True
+HV8EC1FC,3A,False,False,False,True,True
+HV8EC571,3A,False,False,False,True,True
+HV8EDEC1,3A,False,False,False,True,True
+HV8F21A4,3A,False,False,False,False,True
+HV8F5511,2B,False,False,False,False,True
+HV8FFC59,3A,False,False,False,True,True
+HV900120,3A,False,False,False,False,True
+HV903ACF,2B,False,False,False,False,True
+HV9050EF,2A,False,False,False,False,True
+HV9050F7,3B,False,False,False,True,True
+HV90CC85,2A,False,False,False,False,True
+HV910F52,3A,False,False,False,False,True
+HV911609,3B,False,False,False,False,True
+HV9152BE,3B,False,False,False,True,True
+HV91B8D8,2A,False,False,False,False,True
+HV9211E6,2B,False,False,False,False,True
+HV921DC6,3B,False,False,False,True,True
+HV92453F,2B,False,False,False,False,True
+HV924578,3B,False,False,False,False,True
+HV9286FB,3B,False,False,False,True,True
+HV928C27,3B,False,False,False,True,True
+HV93CEF0,2B,False,False,False,False,True
+HV93FD33,3A,False,False,False,False,True
+HV946FBE,3A,False,False,False,True,True
+HV948084,3B,False,False,False,False,True
+HV949399,3B,False,False,False,True,True
+HV949BD9,3B,False,False,False,False,True
+HV94D044,3A,False,False,False,False,True
+HV94F6AD,3A,False,False,False,True,True
+HV9569FD,3A,False,False,False,False,True
+HV95A8CB,3A,False,False,False,False,True
+HV95FC35,3A,False,False,False,False,True
+HV962ED6,3A,False,False,False,False,True
+HV9653DF,2A,False,False,False,False,True
+HV96A88C,3B,False,False,False,False,True
+HV96E29C,2A,False,False,False,False,True
+HV9742DF,3A,False,False,False,False,True
+HV9782E9,3B,False,False,False,False,True
+HV97C3DC,3A,False,False,False,False,True
+HV981F95,3B,False,False,False,True,True
+HV984E0A,2A,False,False,False,False,True
+HV987C23,3A,False,False,False,True,True
+HV98A0D0,3B,False,False,False,True,True
+HV9ACC62,3A,False,False,False,True,True
+HV9B1E6A,2B,False,False,False,False,True
+HV9B2783,3A,False,False,False,False,True
+HV9B9EAB,2B,False,False,False,False,True
+HV9BF7C7,3B,False,False,False,False,True
+HV9BFAA9,3B,False,False,False,True,True
+HV9C303C,labcoach-k3,True,False,False,False,False
+HV9C5621,3A,False,False,False,False,True
+HV9C677A,3B,False,False,False,False,True
+HV9C9E98,2A,False,False,False,False,True
+HV9CA8B5,3B,False,False,False,False,True
+HV9D35A7,3A,False,False,False,True,True
+HV9D71BC,3B,False,False,False,False,True
+HV9D842F,2B,False,False,False,False,True
+HV9D87A0,2A,False,False,False,False,True
+HV9DF889,labcoach-k3,True,False,False,False,False
+HV9E3FFE,2A,False,False,False,False,True
+HV9E8F29,3A,False,False,False,False,True
+HV9EE163,2A,False,False,False,False,True
+HV9EEC6A,3A,False,False,False,False,True
+HV9FCBBE,2B,False,False,False,False,True
+HV9FD40F,3B,False,False,False,False,True
+HV9FFCA8,labcoach-k3,True,False,False,False,False
+HVA010A5,3B,False,False,False,True,True
+HVA08A0D,3A,False,False,False,False,True
+HVA0A6F1,3B,False,False,False,False,True
+HVA0DF2F,3A,False,False,False,False,True
+HVA149B3,3A,False,False,False,True,True
+HVA18E9E,2B,False,False,False,False,True
+HVA1C087,2A,False,False,False,False,True
+HVA2D2E8,3A,False,False,False,True,True
+HVA3AB89,2B,False,False,False,False,True
+HVA3E97E,3B,False,False,False,False,True
+HVA3EA0C,3A,False,False,False,False,True
+HVA40F12,3B,False,False,False,True,True
+HVA4F952,2B,False,False,False,False,True
+HVA5283C,3A,False,False,False,False,True
+HVA52F86,2B,False,False,False,False,True
+HVA55C95,3B,False,False,False,True,True
+HVA56DF7,2B,False,False,False,False,True
+HVA5A5CE,3A,False,False,False,False,True
+HVA5C338,3A,False,False,False,False,True
+HVA60277,2B,False,False,False,False,True
+HVA6329B,3B,False,False,False,False,True
+HVA63B5E,3A,False,False,False,True,True
+HVA64091,3A,False,False,False,True,True
+HVA648D9,3B,False,False,False,False,True
+HVA67D0C,3A,False,False,False,True,True
+HVA6AE6E,3B,False,False,False,False,True
+HVA6C74D,3B,False,False,False,False,True
+HVA6F3BB,2A,False,False,False,False,True
+HVA776F0,3A,False,False,False,False,True
+HVA796D5,3B,False,False,False,True,True
+HVA7ECF1,labcoach-k3,True,False,False,False,False
+HVA808C9,2A,False,False,False,False,True
+HVA830E2,3A,False,False,False,True,True
+HVA84EAE,3A,False,False,False,False,True
+HVA88AD3,2A,False,False,False,False,True
+HVA8C669,2B,False,False,False,False,True
+HVA92236,3B,False,False,False,False,True
+HVA95514,2A,False,False,False,False,True
+HVA9C28A,3A,False,False,False,False,True
+HVAA2C49,3B,False,False,False,False,True
+HVAA52ED,3B,False,False,False,True,True
+HVAAFABA,2A,False,False,False,False,True
+HVAB5584,3B,False,False,False,False,True
+HVABA7DC,3B,False,False,False,False,True
+HVACCAB3,3A,False,False,False,True,True
+HVAD0B9A,3B,False,False,False,True,True
+HVAD3551,3A,False,False,False,False,True
+HVAE01FF,3A,False,False,False,False,True
+HVAE2C2B,2A,False,False,False,False,True
+HVAE90D1,3A,False,False,False,False,True
+HVAE9B1C,3A,False,False,False,True,True
+HVAF24A8,3B,False,False,False,False,True
+HVAF7378,3A,False,False,False,False,True
+HVAF8EB1,3B,False,False,False,False,True
+HVAFF3E8,3A,False,False,False,False,True
+HVAFF572,3A,False,False,False,False,True
+HVB0B0F3,3A,False,False,False,False,True
+HVB0FE1E,3B,False,False,False,True,True
+HVB18257,3A,False,False,False,False,True
+HVB1C8C2,3B,False,False,False,False,True
+HVB209FB,2B,False,False,False,False,True
+HVB20FD5,2A,False,False,False,False,True
+HVB24C47,3A,False,False,False,True,True
+HVB25CA0,3A,False,False,False,False,True
+HVB2BB43,3B,False,False,False,False,True
+HVB30DBA,3B,False,False,False,False,True
+HVB3148E,3B,False,False,False,False,True
+HVB31CD0,3B,False,False,False,False,True
+HVB335ED,3B,False,False,False,False,True
+HVB35FB7,2A,False,False,False,False,True
+HVB3CCE0,3A,False,False,False,False,True
+HVB3E62E,3B,False,False,False,False,True
+HVB420AD,2B,False,False,False,False,True
+HVB4D525,3A,False,False,False,False,True
+HVB4F426,2B,False,False,False,False,True
+HVB50E1B,3A,False,False,False,True,True
+HVB55DF5,2B,False,False,False,False,True
+HVB5EC75,3B,False,False,False,False,True
+HVB66DC6,3A,False,False,False,False,True
+HVB6A074,3A,False,False,False,True,True
+HVB6B346,2B,False,False,False,False,True
+HVB6FE6E,2B,False,False,False,False,True
+HVB71B0B,3A,False,False,False,False,True
+HVB7C7FF,3A,False,False,False,False,True
+HVB7CBDE,3B,False,False,False,True,True
+HVB80E79,3A,False,False,False,False,True
+HVB83A87,3A,False,False,False,True,True
+HVB8AEE1,2B,False,False,False,False,True
+HVB9329B,3B,False,False,False,False,True
+HVB95ACF,3B,False,False,False,False,True
+HVB9955C,2A,False,False,False,False,True
+HVBA36E2,3A,False,False,False,False,True
+HVBABA3B,2A,False,False,False,False,True
+HVBACDC9,2A,False,False,False,False,True
+HVBB8093,3B,False,False,False,False,True
+HVBB9009,2A,False,False,False,False,True
+HVBBA2D7,3A,False,False,False,False,True
+HVBBA885,3B,False,False,False,False,True
+HVBC21D4,3B,False,False,False,False,True
+HVBC2610,3A,False,False,False,True,True
+HVBC4F48,3A,False,False,False,False,True
+HVBC8698,2A,False,False,False,False,True
+HVBCDF76,2B,False,False,False,False,True
+HVBCFBC0,3B,False,False,False,False,True
+HVBDEA89,3B,False,False,False,False,True
+HVBE1171,3B,False,False,False,False,True
+HVBE5533,3A,False,False,False,False,True
+HVBE7CE2,2B,False,False,False,False,True
+HVBE9E06,3A,False,False,False,False,True
+HVBF95C4,3A,False,False,False,True,True
+HVBF9DAD,3B,False,False,False,False,True
+HVBF9E0A,3A,False,False,False,False,True
+HVBFE5B2,3A,False,False,False,False,True
+HVBFF1B7,2A,False,False,False,False,True
+HVC02550,2A,False,False,False,False,True
+HVC05671,2B,False,False,False,False,True
+HVC0E342,3B,False,False,False,False,True
+HVC0F62A,2A,False,False,False,False,True
+HVC10716,3A,False,False,False,False,True
+HVC11596,3B,False,False,False,False,True
+HVC11F08,2B,False,False,False,False,True
+HVC18B20,3B,False,False,False,False,True
+HVC1ABD3,3A,False,False,False,False,True
+HVC1E00A,2A,False,False,False,False,True
+HVC24970,3B,False,False,False,False,True
+HVC25138,3B,False,False,False,False,True
+HVC2DD12,3B,False,False,False,False,True
+HVC3A23B,3B,False,False,False,False,True
+HVC3BE52,3B,False,False,False,True,True
+HVC3C436,2B,False,False,False,False,True
+HVC3CFA9,3A,False,False,False,True,True
+HVC3F447,2B,False,False,False,False,True
+HVC3F9F7,2A,False,False,False,False,True
+HVC4E92A,3A,False,False,False,False,True
+HVC4FEA7,3B,False,False,False,False,True
+HVC53624,2B,False,False,False,False,True
+HVC55541,3B,False,False,False,False,True
+HVC5847F,3B,False,False,False,False,True
+HVC5A3EC,3B,False,False,False,False,True
+HVC5B34C,3A,False,False,False,True,True
+HVC5D7C2,2B,False,False,False,False,True
+HVC601AF,3A,False,False,False,False,True
+HVC706C0,3B,False,False,False,True,True
+HVC7206D,3A,False,False,False,False,True
+HVC7A78A,labcoach-k3,True,False,False,False,False
+HVC7ADC1,2B,False,False,False,False,True
+HVC8598A,3A,False,False,False,False,True
+HVC8664F,3B,False,False,False,True,True
+HVC88782,2B,False,False,False,False,True
+HVC961EF,2A,False,False,False,False,True
+HVC96486,3B,False,False,False,False,True
+HVC9B3B4,3A,False,False,False,False,True
+HVC9C189,3B,False,False,False,False,True
+HVCAA497,3B,False,False,False,False,True
+HVCB1EFE,3A,False,False,False,False,True
+HVCB21D8,3B,False,False,False,False,True
+HVCB4BB0,3A,False,False,False,False,True
+HVCB6DF9,3A,False,False,False,False,True
+HVCBA783,2B,False,False,False,False,True
+HVCBAD6A,3B,False,False,False,False,True
+HVCC2627,3B,False,False,False,False,True
+HVCC544A,2B,False,False,False,False,True
+HVCC5B0B,2A,False,False,False,False,True
+HVCC6861,3A,False,False,False,True,True
+HVCC74C9,2A,False,False,False,False,True
+HVCCD992,3A,False,False,False,True,True
+HVCD6793,2B,False,False,False,False,True
+HVCD9425,3B,False,False,False,True,True
+HVCE0459,3B,False,False,False,False,True
+HVCE3BBC,3A,False,False,False,False,True
+HVCE5FA7,3A,False,False,False,False,True
+HVCECB30,2A,False,False,False,False,True
+HVCEED88,3A,False,False,False,False,True
+HVCF7F8E,2B,False,False,False,False,True
+HVCFEFEA,3B,False,False,False,False,True
+HVD06673,3B,False,False,False,False,True
+HVD08525,2B,False,False,False,False,True
+HVD08854,3B,False,False,False,True,True
+HVD0F6D4,labcoach-k3,True,False,False,False,False
+HVD132A5,3B,False,False,False,False,True
+HVD145A6,2A,False,False,False,False,True
+HVD14C1E,3A,False,False,False,False,True
+HVD190A4,2A,False,False,False,False,True
+HVD1C11A,3B,False,False,False,False,True
+HVD1EC9D,3B,False,False,False,False,True
+HVD29C27,3A,False,False,False,True,True
+HVD2DB0D,labcoach-k3,True,False,False,False,False
+HVD2F0EC,3B,False,False,False,False,True
+HVD3396E,3A,False,False,False,True,True
+HVD35E5B,3B,False,False,False,False,True
+HVD36FE9,3B,False,False,False,False,True
+HVD3B090,2B,False,False,False,False,True
+HVD3C2BB,3A,False,False,False,False,True
+HVD40735,3A,False,False,False,True,True
+HVD455A8,3A,False,False,False,False,True
+HVD4D8E3,2A,False,False,False,False,True
+HVD55733,labcoach-k3,True,False,False,False,False
+HVD5B3F7,3A,False,False,False,False,True
+HVD608B5,3B,False,False,False,False,True
+HVD61A86,3A,False,False,False,False,True
+HVD64B53,3B,False,False,False,False,True
+HVD65A59,3B,False,False,False,False,True
+HVD669B7,3B,False,False,False,True,True
+HVD693A7,2B,False,False,False,False,True
+HVD69CE3,3B,False,False,False,False,True
+HVD6AFD0,2A,False,False,False,False,True
+HVD6B9A1,3B,False,False,False,False,True
+HVD7388B,3B,False,False,False,False,True
+HVD74BE4,2B,False,False,False,False,True
+HVD77EB3,2A,False,False,False,False,True
+HVD7B250,3B,False,False,False,False,True
+HVD8209D,2B,False,False,False,False,True
+HVD848FA,2A,False,False,False,False,True
+HVD8C0C7,3A,False,False,False,False,True
+HVD8E30F,3A,False,False,False,True,True
+HVD9614D,3A,False,False,False,False,True
+HVD97F22,3A,False,False,False,False,True
+HVD99A52,3A,False,False,False,True,True
+HVDA6967,3B,False,False,False,False,True
+HVDA81B7,2A,False,False,False,False,True
+HVDB0B1E,3B,False,False,False,False,True
+HVDB48E3,3A,False,False,False,False,True
+HVDBA357,2B,False,False,False,False,True
+HVDBAF43,3B,False,False,False,False,True
+HVDBCA65,3A,False,False,False,False,True
+HVDC40F1,2A,False,False,False,False,True
+HVDCA27A,3A,False,False,False,False,True
+HVDCA3C7,3A,False,False,False,False,True
+HVDCB7F7,3B,False,False,False,False,True
+HVDCCEBB,2B,False,False,False,False,True
+HVDDEEFD,2B,False,False,False,False,True
+HVDE2A63,3A,False,False,False,False,True
+HVDE5676,3A,False,False,False,False,True
+HVDE6B65,3A,False,False,False,False,True
+HVDEAC05,3B,False,False,False,False,True
+HVDF3425,3B,False,False,False,False,True
+HVDF770B,3B,False,False,False,False,True
+HVE0157D,2A,False,False,False,False,True
+HVE025ED,2A,False,False,False,False,True
+HVE04A90,3B,False,False,False,False,True
+HVE08A02,2B,False,False,False,False,True
+HVE0DAB5,3A,False,False,False,True,True
+HVE0EFDD,3B,False,False,False,False,True
+HVE0FC77,3B,False,False,False,False,True
+HVE14156,3B,False,False,False,False,True
+HVE20DCC,2A,False,False,False,False,True
+HVE22FAF,3B,False,False,False,False,True
+HVE2361A,3A,False,False,False,True,True
+HVE267A2,3B,False,False,False,False,True
+HVE2BECB,3B,False,False,False,True,True
+HVE33B3D,2B,False,False,False,False,True
+HVE35D5E,3A,False,False,False,False,True
+HVE3E595,3A,False,False,False,False,True
+HVE40D4C,3A,False,False,False,False,True
+HVE4231E,3A,False,False,False,False,True
+HVE439C4,2A,False,False,False,False,True
+HVE4581F,2B,False,False,False,False,True
+HVE465D9,3A,False,False,False,False,True
+HVE48980,3B,False,False,False,False,True
+HVE51EB5,dev,True,False,False,True,False
+HVE5544C,2A,False,False,False,False,True
+HVE587D1,3A,False,False,False,False,True
+HVE593DD,3A,False,False,False,True,True
+HVE63DCA,2B,False,False,False,False,True
+HVE6CDE0,2B,False,False,False,False,True
+HVE72ED0,3B,False,False,False,False,True
+HVE7582E,3B,False,False,False,False,True
+HVE7655B,3B,False,False,False,False,True
+HVE81175,3B,False,False,False,False,True
+HVE89A6E,3A,False,False,False,False,True
+HVE8A76C,3B,False,False,False,True,True
+HVE8AEBA,3B,False,False,False,False,True
+HVE8B9E2,3A,False,False,False,True,True
+HVE8EDAC,2B,False,False,False,False,True
+HVE90CA8,3B,False,False,False,False,True
+HVE93452,3A,False,False,False,False,True
+HVE9574E,2A,False,False,False,False,True
+HVEA7D0D,2B,False,False,False,False,True
+HVEAA501,3A,False,False,False,False,True
+HVEABC89,2A,False,False,False,False,True
+HVEB60ED,3B,False,False,False,True,True
+HVEB6918,3B,False,False,False,False,True
+HVEC12D1,2A,False,False,False,False,True
+HVEC22E7,3B,False,False,False,False,True
+HVEC49B2,3A,False,False,False,False,True
+HVEC4EB2,3B,False,False,False,False,True
+HVEC6094,3B,False,False,False,False,True
+HVECC946,2B,False,False,False,False,True
+HVECD1F0,2A,False,False,False,False,True
+HVED2CF7,3B,False,False,False,True,True
+HVED4AEB,3B,False,False,False,False,True
+HVED5DBF,2A,False,False,False,False,True
+HVED6CFE,2B,False,False,False,False,True
+HVED76FC,3B,False,False,False,True,True
+HVEDABCD,3B,False,False,True,True,False
+HVEDB6AA,3B,False,False,False,False,True
+HVEDC8AA,3A,False,False,False,False,True
+HVEE1F86,3B,False,False,False,False,True
+HVEE29C3,3A,False,False,False,True,True
+HVEE779D,3A,False,False,False,True,True
+HVEEA47B,3A,False,False,False,True,True
+HVEEDE79,3A,False,False,False,False,True
+HVEEF999,3A,False,False,False,True,True
+HVEF8484,3A,False,False,False,False,True
+HVEF8D97,3B,False,False,False,False,True
+HVEFAAB8,2B,False,False,False,False,True
+HVEFB0C8,3A,False,False,False,True,True
+HVEFB477,2A,False,False,False,False,True
+HVF01224,3A,False,False,False,False,True
+HVF050BE,3B,False,False,False,False,True
+HVF16F4C,3B,False,False,False,False,True
+HVF171DE,3B,False,False,False,False,True
+HVF1B6CE,3B,False,False,False,False,True
+HVF1CD9C,3A,False,False,False,True,True
+HVF1D06A,2A,False,False,False,False,True
+HVF1D561,2B,False,False,False,False,True
+HVF21644,2B,False,False,False,False,True
+HVF2D945,2A,False,False,False,False,True
+HVF2E879,3A,False,False,False,True,True
+HVF327A3,3B,False,False,False,True,True
+HVF447FB,3B,False,False,False,False,True
+HVF47C8B,2A,False,False,False,False,True
+HVF4C5B7,3A,False,False,False,False,True
+HVF50CF7,3B,False,False,False,False,True
+HVF53A6E,2B,False,False,False,False,True
+HVF5BBC5,3A,False,False,False,False,True
+HVF6169E,3A,False,False,False,False,True
+HVF61881,3B,False,False,False,False,True
+HVF66440,3B,False,False,False,True,True
+HVF66A6E,3A,False,False,False,False,True
+HVF6CB79,3A,False,False,False,True,True
+HVF6DA7C,2B,False,False,False,False,True
+HVF740D4,2A,False,False,False,False,True
+HVF78AD7,3A,False,False,False,False,True
+HVF7F588,3B,False,False,False,True,True
+HVF8423E,2A,False,False,False,False,True
+HVF85641,3A,False,False,False,True,True
+HVF8A17E,3A,False,False,False,False,True
+HVF8AF2F,2A,False,False,False,False,True
+HVF8D1A6,2A,False,False,False,False,True
+HVF8F95D,3A,False,False,False,False,True
+HVF96ACC,3A,False,False,False,True,True
+HVFA6743,3A,False,False,False,True,True
+HVFADB1F,3A,False,False,False,False,True
+HVFADE14,3A,False,False,False,False,True
+HVFAE355,2A,False,False,False,False,True
+HVFB1608,3B,False,False,False,False,True
+HVFB9914,3B,False,False,False,False,True
+HVFB9F5F,3A,False,False,False,True,True
+HVFBADA2,3A,False,False,False,False,True
+HVFBE2FB,3A,False,False,False,False,True
+HVFC465C,3A,False,False,False,False,True
+HVFC8EFF,3A,False,False,False,True,True
+HVFC9945,3B,False,False,False,False,True
+HVFD3A9E,3B,False,False,False,False,True
+HVFD61F6,3A,False,False,False,True,True
+HVFD90FA,3A,False,False,False,False,True
+HVFD923D,3A,False,False,False,False,True
+HVFE5D26,3B,False,False,False,True,True
+HVFE6ACE,3B,False,False,False,True,True
+HVFEA690,3A,False,False,False,False,True
+HVFEAFEA,2B,False,False,False,False,True
+HVFEB3BB,3B,False,False,False,False,True
+HVFF0B54,3B,False,False,False,False,True
+HVFF2794,3A,False,False,False,False,True
+HVFF4775,2B,False,False,False,False,True
+HVFFE580,3A,False,False,False,False,True
+HV0B6CEB,(không ghi),False,True,False,False,False
+HV5D80FE,dev,True,False,False,False,False
+HVCF0CC4,dev,True,False,False,False,False
+HV090186,(không ghi),False,True,False,False,False
+HV0DE754,(không ghi),False,True,False,False,False
+HV0ED07B,(không ghi),False,True,False,False,False
+HV1639D6,(không ghi),False,True,False,False,False
+HV16A50C,(không ghi),False,True,False,False,False
+HV1F11EF,(không ghi),False,True,False,False,False
+HV1F35C5,(không ghi),False,True,False,False,False
+HV235C20,(không ghi),False,True,False,False,False
+HV28D59A,(không ghi),False,True,False,True,False
+HV2C2779,(không ghi),False,True,False,False,False
+HV2EE587,(không ghi),False,True,False,False,False
+HV30ADC5,(không ghi),False,True,False,False,False
+HV3189EF,(không ghi),False,True,False,False,False
+HV490720,(không ghi),False,True,False,False,False
+HV4FA9A7,(không ghi),False,True,False,False,False
+HV57AE2F,(không ghi),False,True,False,True,False
+HV5F3D40,(không ghi),False,True,False,False,False
+HV69D64A,(không ghi),False,True,False,False,False
+HV6A7899,(không ghi),False,True,False,False,False
+HV6D7674,(không ghi),False,True,False,False,False
+HV6F2C35,(không ghi),False,True,False,False,False
+HV798E02,(không ghi),False,True,False,False,False
+HV822165,(không ghi),False,True,False,False,False
+HV8A3507,(không ghi),False,True,False,False,False
+HV9122DB,(không ghi),False,True,False,False,False
+HV94F2E7,(không ghi),False,True,False,False,False
+HVA70D6F,(không ghi),False,True,False,False,False
+HVA764D9,(không ghi),False,True,False,True,False
+HVB61963,(không ghi),False,True,False,False,False
+HVB7EAFF,(không ghi),False,True,False,False,False
+HVBBBCA8,(không ghi),False,True,False,False,False
+HVBD84AF,(không ghi),False,True,False,False,False
+HVC388B7,(không ghi),False,True,False,False,False
+HVC49A72,(không ghi),False,True,False,False,False
+HVC80DEE,(không ghi),False,True,False,False,False
+HVCA3BE1,(không ghi),False,True,False,False,False
+HVCEB1BC,(không ghi),False,True,False,False,False
+HVDB1104,(không ghi),False,True,False,False,False
+HVDF1338,(không ghi),False,True,False,False,False
+HVE0D4F3,(không ghi),False,True,False,False,False
+HVE1C9C5,(không ghi),False,True,False,True,False
+HVE1FC62,(không ghi),False,True,False,False,False
+HVE51A7A,(không ghi),False,True,False,False,False
+HVEBFED7,(không ghi),False,True,False,False,False
+HVEF0C49,(không ghi),False,True,False,False,False
+HVFF0B60,(không ghi),False,True,False,False,False
+HVFF4483,(không ghi),False,True,False,False,False
+HV5C2EE7,(không ghi),False,True,False,True,False
+HV730E6C,(không ghi),False,True,False,True,False
+HV0008FC,AI20K Level 3-4,False,False,False,False,True
+HV000C47,AI20K Level 3-4,False,False,False,True,True
+HV0014B9,AI20K Level 2,False,False,False,False,True
+HV00AA3C,AI20K Level 3-4,False,False,False,True,True
+HV00CEC1,AI20K Level 3-4,False,False,False,True,True
+HV011066,AI20K Level 2,False,False,False,False,True
+HV0158DA,AI20K Level 3-4,False,False,False,True,True
+HV0183D8,AI20K Level 2,False,False,False,False,True
+HV01B356,AI20K Level 3-4,False,False,False,True,True
+HV01B6E9,AI20K Level 3-4,False,False,False,False,True
+HV01E3A2,AI20K Level 3-4,False,False,False,False,True
+HV01E896,AI20K Level 3-4,False,False,False,True,True
+HV01F32A,AI20K Level 2,False,False,False,False,True
+HV01FAFA,AI20K Level 2,False,False,False,False,True
+HV02436D,AI20K Level 3-4,False,False,False,False,True
+HV02804A,AI20K Level 3-4,False,False,False,True,True
+HV02F8EC,AI20K Level 3-4,False,False,False,True,True
+HV032066,AI20K Level 2,False,False,False,False,True
+HV03795D,AI20K Level 3-4,False,False,False,True,True
+HV0389D1,AI20K Level 3-4,False,False,False,True,True
+HV03F168,AI20K Level 2,False,False,False,False,True
+HV03F4AB,AI20K Level 3-4,False,False,False,False,True
+HV04159C,AI20K Level 3-4,False,False,False,True,True
+HV04A4F1,AI20K Level 2,False,False,False,False,True
+HV050C08,AI20K Level 2,False,False,False,False,True
+HV051EF7,AI20K Level 2,False,False,False,False,True
+HV053771,AI20K Level 2,False,False,False,False,True
+HV054A01,AI20K Level 3-4,False,False,False,False,True
+HV0566FB,AI20K Level 3-4,False,False,False,True,True
+HV056BCB,AI20K Level 2,False,False,False,False,True
+HV059718,AI20K Level 2,False,False,False,False,True
+HV059E6B,AI20K Level 2,False,False,False,False,True
+HV05C5D4,AI20K Level 2,False,False,False,False,True
+HV063625,AI20K Level 3-4,False,False,False,True,True
+HV06FC8F,AI20K Level 3-4,False,False,False,True,True
+HV071E52,AI20K Level 2,False,False,False,False,True
+HV072B26,AI20K Level 2,False,False,False,False,True
+HV079763,AI20K Level 3-4,False,False,False,True,True
+HV07A46B,AI20K Level 3-4,False,False,False,True,True
+HV07B86D,AI20K Level 3-4,False,False,False,True,True
+HV07C833,AI20K Level 2,False,False,False,False,True
+HV07F7E5,AI20K Level 2,False,False,False,True,True
+HV086536,AI20K Level 3-4,False,False,False,True,True
+HV08892E,AI20K Level 2,False,False,False,False,True
+HV088F63,AI20K Level 3-4,False,False,False,True,True
+HV0897A6,AI20K Level 3-4,False,False,False,True,True
+HV08A5BB,AI20K Level 2,False,False,False,False,True
+HV08BD17,AI20K Level 2,False,False,False,False,True
+HV08BF2C,AI20K Level 2,False,False,False,False,True
+HV08DB97,AI20K Level 3-4,False,False,False,False,True
+HV09012F,AI20K Level 3-4,False,False,False,True,True
+HV091001,AI20K Level 2,False,False,False,False,True
+HV0922FB,AI20K Level 3-4,False,False,False,True,True
+HV096710,AI20K Level 3-4,False,False,False,True,True
+HV09809D,AI20K Level 2,False,False,False,False,True
+HV09D5E7,AI20K Level 3-4,False,False,False,True,True
+HV09EA37,AI20K Level 3-4,False,False,False,True,True
+HV0B5E04,AI20K Level 3-4,False,False,False,False,True
+HV0B88BC,AI20K Level 3-4,False,False,False,True,True
+HV0C1374,AI20K Level 2,False,False,False,False,True
+HV0C3AC1,AI20K Level 3-4,False,False,False,True,True
+HV0C884D,AI20K Level 3-4,False,False,False,True,True
+HV0C9965,AI20K Level 3-4,False,False,False,True,True
+HV0CB2C1,AI20K Level 2,False,False,False,False,True
+HV0CB8E4,AI20K Level 2,False,False,False,False,True
+HV0CBFD1,AI20K Level 2,False,False,False,False,True
+HV0CC22C,AI20K Level 3-4,False,False,False,True,True
+HV0CCF72,AI20K Level 2,False,False,False,False,True
+HV0CF0F1,AI20K Level 3-4,False,False,False,True,True
+HV0CF6B3,AI20K Level 3-4,False,False,False,True,True
+HV0D9555,AI20K Level 2,False,False,False,False,True
+HV0DC90E,AI20K Level 3-4,False,False,False,True,True
+HV0DFEF5,AI20K Level 2,False,False,False,False,True
+HV0E03C6,AI20K Level 2,False,False,False,False,True
+HV0E095B,AI20K Level 3-4,False,False,False,True,True
+HV0E1285,AI20K Level 3-4,False,False,False,True,True
+HV0E970B,AI20K Level 3-4,False,False,False,True,True
+HV0EA981,AI20K Level 3-4,False,False,False,True,True
+HV0EB482,AI20K Level 3-4,False,False,False,False,True
+HV0EB9AE,AI20K Level 2,False,False,False,False,True
+HV0ECDF3,AI20K Level 3-4,False,False,False,True,True
+HV0ED49B,AI20K Level 3-4,False,False,False,True,True
+HV0EF390,AI20K Level 3-4,False,False,False,True,True
+HV0F533D,AI20K Level 3-4,False,False,False,False,True
+HV0FC4C6,AI20K Level 3-4,False,False,False,False,True
+HV0FD981,AI20K Level 2,False,False,False,False,True
+HV106AD3,AI20K Level 2,False,False,False,True,True
+HV10A3E5,AI20K Level 3-4,False,False,False,True,True
+HV111BD4,AI20K Level 3-4,False,False,False,False,True
+HV11527A,AI20K Level 3-4,False,False,False,True,True
+HV11A5A8,AI20K Level 2,False,False,False,False,True
+HV11F386,AI20K Level 2,False,False,False,False,True
+HV121DCE,AI20K Level 2,False,False,False,False,True
+HV1228E9,AI20K Level 2,False,False,False,False,True
+HV12520B,AI20K Level 2,False,False,False,False,True
+HV1254AF,AI20K Level 2,False,False,False,False,True
+HV126E81,AI20K Level 2,False,False,False,False,True
+HV128395,AI20K Level 3-4,False,False,False,False,True
+HV129AC3,AI20K Level 2,False,False,False,False,True
+HV12BE81,AI20K Level 3-4,False,False,False,True,True
+HV12F8F7,AI20K Level 2,False,False,False,False,True
+HV1394DC,AI20K Level 2,False,False,False,False,True
+HV141972,AI20K Level 2,False,False,False,False,True
+HV142B6E,AI20K Level 3-4,False,False,False,True,True
+HV145E09,AI20K Level 2,False,False,False,False,True
+HV14DAF8,AI20K Level 3-4,False,False,False,True,True
+HV1522B3,AI20K Level 3-4,False,False,False,False,True
+HV162093,AI20K Level 3-4,False,False,False,False,True
+HV16618D,AI20K Level 3-4,False,False,False,True,True
+HV16BFCB,AI20K Level 2,False,False,False,False,True
+HV16E1A6,AI20K Level 3-4,False,False,False,True,True
+HV170E66,AI20K Level 3-4,False,False,False,True,True
+HV17810A,AI20K Level 3-4,False,False,False,True,True
+HV179AD4,AI20K Level 3-4,False,False,False,True,True
+HV17BB66,AI20K Level 2,False,False,False,False,True
+HV17CDE1,AI20K Level 3-4,False,False,False,True,True
+HV17CE92,AI20K Level 2,False,False,False,False,True
+HV17DF2D,AI20K Level 2,False,False,False,False,True
+HV17E988,AI20K Level 3-4,False,False,False,True,True
+HV181F2E,AI20K Level 3-4,False,False,False,True,True
+HV183FE4,AI20K Level 2,False,False,False,False,True
+HV192617,AI20K Level 3-4,False,False,False,True,True
+HV1946C9,AI20K Level 3-4,False,False,False,False,True
+HV194E00,AI20K Level 3-4,False,False,False,True,True
+HV19791F,AI20K Level 3-4,False,False,False,True,True
+HV197BB0,AI20K Level 3-4,False,False,False,True,True
+HV199F41,AI20K Level 2,False,False,False,False,True
+HV19B171,AI20K Level 3-4,False,False,False,False,True
+HV19B94B,AI20K Level 3-4,False,False,False,True,True
+HV19FDCA,AI20K Level 2,False,False,False,False,True
+HV19FE69,AI20K Level 2,False,False,False,False,True
+HV1A6F32,AI20K Level 3-4,False,False,False,True,True
+HV1AB9DF,AI20K Level 2,False,False,False,False,True
+HV1B1232,AI20K Level 2,False,False,False,False,True
+HV1BBF83,AI20K Level 3-4,False,False,False,False,True
+HV1C4AF8,AI20K Level 3-4,False,False,False,True,True
+HV1C56C3,AI20K Level 3-4,False,False,False,True,True
+HV1C6143,AI20K Level 2,False,False,False,False,True
+HV1C7ADC,AI20K Level 2,False,False,False,False,True
+HV1CF935,AI20K Level 3-4,False,False,False,True,True
+HV1D076F,AI20K Level 2,False,False,False,False,True
+HV1D336A,AI20K Level 3-4,False,False,False,True,True
+HV1D51BD,AI20K Level 2,False,False,False,False,True
+HV1E2CF0,AI20K Level 3-4,False,False,False,False,True
+HV1E2D3E,AI20K Level 3-4,False,False,False,True,True
+HV1E38B7,AI20K Level 3-4,False,False,False,True,True
+HV1E6480,AI20K Level 3-4,False,False,False,True,True
+HV1EB127,AI20K Level 2,False,False,False,False,True
+HV1EBAD8,AI20K Level 3-4,False,False,False,True,True
+HV1F069D,AI20K Level 2,False,False,False,False,True
+HV1F3A02,AI20K Level 2,False,False,False,False,True
+HV1F9B38,AI20K Level 3-4,False,False,False,True,True
+HV1FE4FA,AI20K Level 2,False,False,False,False,True
+HV201702,AI20K Level 3-4,False,False,False,True,True
+HV201886,AI20K Level 2,False,False,False,False,True
+HV208386,AI20K Level 2,False,False,False,False,True
+HV20FFDA,AI20K Level 2,False,False,False,False,True
+HV2112A6,AI20K Level 3-4,False,False,False,True,True
+HV21382E,AI20K Level 3-4,False,False,False,False,True
+HV218F0E,AI20K Level 3-4,False,False,False,True,True
+HV21AA1F,AI20K Level 2,False,False,False,False,True
+HV223ED4,AI20K Level 3-4,False,False,False,True,True
+HV226EA6,AI20K Level 3-4,False,False,False,True,True
+HV22A688,AI20K Level 3-4,False,False,False,True,True
+HV22A86B,AI20K Level 3-4,False,False,False,False,True
+HV22D8AA,AI20K Level 3-4,False,False,False,False,True
+HV233925,AI20K Level 3-4,False,False,False,True,True
+HV23A2DC,AI20K Level 3-4,False,False,False,True,True
+HV242B15,AI20K Level 2,False,False,False,False,True
+HV24308A,AI20K Level 3-4,False,False,False,True,True
+HV246080,AI20K Level 3-4,False,False,False,False,True
+HV246605,AI20K Level 3-4,False,False,False,True,True
+HV24819D,AI20K Level 3-4,False,False,False,False,True
+HV2498FA,AI20K Level 3-4,False,False,False,True,True
+HV24A27E,AI20K Level 3-4,False,False,False,True,True
+HV24CC2D,AI20K Level 3-4,False,False,False,False,True
+HV24FCA4,AI20K Level 3-4,False,False,False,True,True
+HV2513B7,AI20K Level 3-4,False,False,False,False,True
+HV25663C,AI20K Level 3-4,False,False,False,True,True
+HV258B84,AI20K Level 3-4,False,False,False,True,True
+HV25A9AA,AI20K Level 3-4,False,False,False,True,True
+HV25B666,AI20K Level 3-4,False,False,False,True,True
+HV25D3CD,AI20K Level 2,False,False,False,True,True
+HV26460A,AI20K Level 2,False,False,False,False,True
+HV2673E5,AI20K Level 3-4,False,False,False,True,True
+HV2676ED,AI20K Level 2,False,False,False,False,True
+HV26DAC1,AI20K Level 3-4,False,False,False,True,True
+HV26F277,AI20K Level 3-4,False,False,False,False,True
+HV270D8A,AI20K Level 3-4,False,False,False,False,True
+HV271FA0,AI20K Level 2,False,False,False,False,True
+HV279B6B,AI20K Level 2,False,False,False,False,True
+HV27DCAD,AI20K Level 3-4,False,False,False,True,True
+HV28054A,AI20K Level 3-4,False,False,False,False,True
+HV28F4D1,AI20K Level 3-4,False,False,False,True,True
+HV2914EB,AI20K Level 2,False,False,False,False,True
+HV292C3F,AI20K Level 2,False,False,False,False,True
+HV292CB1,AI20K Level 3-4,False,False,False,True,True
+HV29842F,AI20K Level 3-4,False,False,False,True,True
+HV2A33B8,AI20K Level 3-4,False,False,False,True,True
+HV2A5461,AI20K Level 2,False,False,False,False,True
+HV2A62F3,AI20K Level 3-4,False,False,False,True,True
+HV2A743A,AI20K Level 2,False,False,False,False,True
+HV2A9DC9,AI20K Level 3-4,False,False,False,True,True
+HV2AB9BB,AI20K Level 2,False,False,False,False,True
+HV2AE40A,AI20K Level 2,False,False,False,False,True
+HV2B3F88,AI20K Level 3-4,False,False,False,True,True
+HV2B9AC4,AI20K Level 3-4,False,False,False,False,True
+HV2BD82D,AI20K Level 3-4,False,False,False,True,True
+HV2BE54E,AI20K Level 3-4,False,False,False,True,True
+HV2BFB3E,AI20K Level 3-4,False,False,False,False,True
+HV2C1021,AI20K Level 2,False,False,False,False,True
+HV2C5A5A,AI20K Level 3-4,False,False,False,False,True
+HV2C66EA,AI20K Level 3-4,False,False,False,True,True
+HV2C8C9A,AI20K Level 3-4,False,False,False,True,True
+HV2CB4CE,AI20K Level 3-4,False,False,False,True,True
+HV2CC9C5,AI20K Level 2,False,False,False,False,True
+HV2CCF09,AI20K Level 3-4,False,False,False,True,True
+HV2CE42E,AI20K Level 3-4,False,False,False,True,True
+HV2D07AB,AI20K Level 3-4,False,False,False,True,True
+HV2D1515,AI20K Level 3-4,False,False,False,True,True
+HV2D44D8,AI20K Level 3-4,False,False,False,False,True
+HV2D605B,AI20K Level 2,False,False,False,False,True
+HV2D659A,AI20K Level 3-4,False,False,False,True,True
+HV2DB46C,AI20K Level 3-4,False,False,False,False,True
+HV2DB89E,AI20K Level 2,False,False,False,False,True
+HV2DC0C2,AI20K Level 3-4,False,False,False,False,True
+HV2DD809,AI20K Level 3-4,False,False,False,True,True
+HV2E20E7,AI20K Level 2,False,False,False,False,True
+HV2E3038,AI20K Level 2,False,False,False,False,True
+HV2EBC28,AI20K Level 3-4,False,False,False,False,True
+HV2F11B1,AI20K Level 3-4,False,False,False,True,True
+HV2F2BDF,AI20K Level 3-4,False,False,False,False,True
+HV2F457E,AI20K Level 3-4,False,False,False,True,True
+HV2F83CB,AI20K Level 3-4,False,False,False,False,True
+HV2FBEA3,AI20K Level 3-4,False,False,False,True,True
+HV30B339,AI20K Level 3-4,False,False,False,False,True
+HV30FA59,AI20K Level 2,False,False,False,False,True
+HV3150F5,AI20K Level 2,False,False,False,False,True
+HV319E64,AI20K Level 3-4,False,False,False,True,True
+HV31B3E1,AI20K Level 3-4,False,False,False,False,True
+HV31C147,AI20K Level 2,False,False,False,False,True
+HV31DE01,AI20K Level 3-4,False,False,False,True,True
+HV32F23B,AI20K Level 3-4,False,False,False,True,True
+HV332E2B,AI20K Level 3-4,False,False,False,False,True
+HV3338C5,AI20K Level 2,False,False,False,True,True
+HV339F36,AI20K Level 2,False,False,False,False,True
+HV344230,AI20K Level 3-4,False,False,False,True,True
+HV346A58,AI20K Level 3-4,False,False,False,True,True
+HV34D7BF,AI20K Level 3-4,False,False,False,True,True
+HV34F597,AI20K Level 3-4,False,False,False,False,True
+HV3575E9,AI20K Level 3-4,False,False,False,False,True
+HV35790A,AI20K Level 3-4,False,False,False,False,True
+HV357D1A,AI20K Level 3-4,False,False,False,True,True
+HV35BEAC,AI20K Level 3-4,False,False,False,True,True
+HV35E93C,AI20K Level 3-4,False,False,False,True,True
+HV362C6C,AI20K Level 2,False,False,False,False,True
+HV3643CC,AI20K Level 3-4,False,False,False,False,True
+HV36507A,AI20K Level 3-4,False,False,False,True,True
+HV365409,AI20K Level 3-4,False,False,False,True,True
+HV368544,AI20K Level 3-4,False,False,False,True,True
+HV36913E,AI20K Level 3-4,False,False,False,True,True
+HV36ADD0,AI20K Level 3-4,False,False,False,True,True
+HV36EF93,AI20K Level 2,False,False,False,False,True
+HV372AC3,AI20K Level 3-4,False,False,False,True,True
+HV375E8A,AI20K Level 3-4,False,False,False,True,True
+HV375ECC,AI20K Level 2,False,False,False,False,True
+HV379028,AI20K Level 2,False,False,False,False,True
+HV37BEB8,AI20K Level 2,False,False,False,False,True
+HV38D7C9,AI20K Level 2,False,False,False,False,True
+HV392C12,AI20K Level 3-4,False,False,False,True,True
+HV395984,AI20K Level 2,False,False,False,False,True
+HV396CEC,AI20K Level 3-4,False,False,False,False,True
+HV39BB48,AI20K Level 2,False,False,False,False,True
+HV39E05F,AI20K Level 2,False,False,False,False,True
+HV3AD2A7,AI20K Level 2,False,False,False,True,True
+HV3AF6BB,AI20K Level 2,False,False,False,False,True
+HV3AFC04,AI20K Level 3-4,False,False,False,True,True
+HV3B28AD,AI20K Level 3-4,False,False,False,False,True
+HV3BB9E8,AI20K Level 2,False,False,False,False,True
+HV3C0CFB,AI20K Level 2,False,False,False,False,True
+HV3C1510,AI20K Level 2,False,False,False,False,True
+HV3C6CB2,AI20K Level 2,False,False,False,False,True
+HV3D0A00,AI20K Level 3-4,False,False,False,True,True
+HV3D44FC,AI20K Level 2,False,False,False,False,True
+HV3D6CF5,AI20K Level 3-4,False,False,False,True,True
+HV3E1749,AI20K Level 3-4,False,False,False,True,True
+HV3E1887,AI20K Level 3-4,False,False,False,True,True
+HV3E335C,AI20K Level 3-4,False,False,False,True,True
+HV3E984C,AI20K Level 3-4,False,False,False,True,True
+HV3EFEAD,AI20K Level 3-4,False,False,False,False,True
+HV3F24B0,AI20K Level 3-4,False,False,False,True,True
+HV3F4721,AI20K Level 2,False,False,False,False,True
+HV3F63DA,AI20K Level 3-4,False,False,False,False,True
+HV3F64ED,AI20K Level 2,False,False,False,True,True
+HV3FA91D,AI20K Level 3-4,False,False,False,False,True
+HV3FB9E8,AI20K Level 3-4,False,False,False,True,True
+HV3FBD69,AI20K Level 2,False,False,False,False,True
+HV401A01,AI20K Level 3-4,False,False,False,True,True
+HV403F99,AI20K Level 3-4,False,False,False,False,True
+HV4056A5,AI20K Level 3-4,False,False,False,True,True
+HV40A3F7,AI20K Level 2,False,False,False,False,True
+HV40B753,AI20K Level 3-4,False,False,False,False,True
+HV40DBB4,AI20K Level 3-4,False,False,False,True,True
+HV410AC3,AI20K Level 3-4,False,False,False,False,True
+HV411CE5,AI20K Level 3-4,False,False,False,True,True
+HV413E00,AI20K Level 3-4,False,False,False,True,True
+HV41642A,AI20K Level 2,False,False,False,True,True
+HV41995D,AI20K Level 3-4,False,False,False,True,True
+HV41DB05,AI20K Level 2,False,False,False,False,True
+HV41E27C,AI20K Level 3-4,False,False,False,True,True
+HV41EB3D,AI20K Level 3-4,False,False,False,True,True
+HV42087C,AI20K Level 3-4,False,False,False,True,True
+HV4217D3,AI20K Level 3-4,False,False,False,True,True
+HV426C75,AI20K Level 2,False,False,False,False,True
+HV42A510,AI20K Level 2,False,False,False,False,True
+HV42B008,AI20K Level 3-4,False,False,False,True,True
+HV42C5F6,AI20K Level 3-4,False,False,False,False,True
+HV42DEC1,AI20K Level 2,False,False,False,False,True
+HV433183,AI20K Level 3-4,False,False,False,True,True
+HV437279,AI20K Level 3-4,False,False,False,True,True
+HV43C0DB,AI20K Level 3-4,False,False,False,True,True
+HV44F21B,AI20K Level 3-4,False,False,False,True,True
+HV4528A8,AI20K Level 3-4,False,False,False,True,True
+HV454628,AI20K Level 2,False,False,False,False,True
+HV455011,AI20K Level 2,False,False,False,False,True
+HV455D3D,AI20K Level 2,False,False,False,False,True
+HV457006,AI20K Level 3-4,False,False,False,True,True
+HV45E5B7,AI20K Level 3-4,False,False,False,True,True
+HV46104D,AI20K Level 3-4,False,False,False,True,True
+HV470EA3,AI20K Level 3-4,False,False,False,True,True
+HV472631,AI20K Level 2,False,False,False,False,True
+HV473858,AI20K Level 2,False,False,False,False,True
+HV4754CD,AI20K Level 3-4,False,False,False,True,True
+HV47950C,AI20K Level 3-4,False,False,False,True,True
+HV47DF01,AI20K Level 3-4,False,False,False,False,True
+HV480173,AI20K Level 3-4,False,False,False,True,True
+HV480557,AI20K Level 2,False,False,False,False,True
+HV4852CC,AI20K Level 3-4,False,False,False,False,True
+HV485DD0,AI20K Level 2,False,False,False,False,True
+HV48DB84,AI20K Level 3-4,False,False,False,False,True
+HV490BD2,AI20K Level 3-4,False,False,False,False,True
+HV494B26,AI20K Level 3-4,False,False,False,False,True
+HV49B535,AI20K Level 2,False,False,False,False,True
+HV49C5C4,AI20K Level 2,False,False,False,False,True
+HV4A2D2D,AI20K Level 3-4,False,False,False,True,True
+HV4A53F8,AI20K Level 3-4,False,False,False,True,True
+HV4A850F,AI20K Level 3-4,False,False,False,True,True
+HV4AA219,AI20K Level 2,False,False,False,False,True
+HV4AD40B,AI20K Level 3-4,False,False,False,False,True
+HV4AD54D,AI20K Level 3-4,False,False,False,False,True
+HV4B0579,AI20K Level 2,False,False,False,False,True
+HV4B23B9,AI20K Level 3-4,False,False,False,False,True
+HV4BC4C4,AI20K Level 2,False,False,False,False,True
+HV4BC9CA,AI20K Level 3-4,False,False,False,True,True
+HV4C430A,AI20K Level 2,False,False,False,False,True
+HV4CB043,AI20K Level 3-4,False,False,False,True,True
+HV4D4861,AI20K Level 3-4,False,False,False,True,True
+HV4D8BA4,AI20K Level 3-4,False,False,False,False,True
+HV4E7EC5,AI20K Level 3-4,False,False,False,True,True
+HV4EB37C,AI20K Level 2,False,False,False,False,True
+HV4EDC94,AI20K Level 3-4,False,False,False,True,True
+HV4F0E3E,AI20K Level 3-4,False,False,False,True,True
+HV4F2EAA,AI20K Level 3-4,False,False,False,True,True
+HV4F48C6,AI20K Level 2,False,False,False,False,True
+HV4FAE5A,AI20K Level 3-4,False,False,False,True,True
+HV502E6C,AI20K Level 3-4,False,False,False,False,True
+HV5033BB,AI20K Level 3-4,False,False,False,False,True
+HV505132,AI20K Level 3-4,False,False,False,False,True
+HV509BEC,AI20K Level 3-4,False,False,False,False,True
+HV50D6CD,AI20K Level 2,False,False,False,False,True
+HV510052,AI20K Level 3-4,False,False,False,True,True
+HV513772,AI20K Level 2,False,False,False,False,True
+HV5158BC,AI20K Level 2,False,False,False,False,True
+HV517C16,AI20K Level 3-4,False,False,False,True,True
+HV51E30D,AI20K Level 3-4,False,False,False,True,True
+HV526501,AI20K Level 2,False,False,False,False,True
+HV526B5C,AI20K Level 3-4,False,False,False,False,True
+HV52A3B7,AI20K Level 3-4,False,False,False,True,True
+HV5309CF,AI20K Level 2,False,False,False,False,True
+HV536254,AI20K Level 3-4,False,False,False,True,True
+HV539DFD,AI20K Level 3-4,False,False,False,True,True
+HV53AD81,AI20K Level 3-4,False,False,False,False,True
+HV53C9E2,AI20K Level 2,False,False,False,False,True
+HV545C71,AI20K Level 3-4,False,False,False,False,True
+HV546893,AI20K Level 3-4,False,False,False,False,True
+HV54A9A9,AI20K Level 3-4,False,False,False,False,True
+HV54C00C,AI20K Level 3-4,False,False,False,False,True
+HV54C503,AI20K Level 3-4,False,False,False,True,True
+HV54D5F1,AI20K Level 3-4,False,False,False,True,True
+HV54F4B8,AI20K Level 3-4,False,False,False,True,True
+HV550EA8,AI20K Level 3-4,False,False,False,True,True
+HV555718,AI20K Level 3-4,False,False,False,True,True
+HV5587FF,AI20K Level 2,False,False,False,False,True
+HV55A156,AI20K Level 3-4,False,False,False,True,True
+HV55D51D,AI20K Level 3-4,False,False,False,False,True
+HV55FEA0,AI20K Level 3-4,False,False,False,False,True
+HV56256F,AI20K Level 3-4,False,False,False,True,True
+HV566E01,AI20K Level 3-4,False,False,False,True,True
+HV567C66,AI20K Level 3-4,False,False,False,True,True
+HV56DFE1,AI20K Level 3-4,False,False,False,True,True
+HV576963,AI20K Level 3-4,False,False,False,True,True
+HV578430,AI20K Level 2,False,False,False,False,True
+HV578883,AI20K Level 3-4,False,False,False,False,True
+HV5793B8,AI20K Level 3-4,False,False,False,True,True
+HV57AF2A,AI20K Level 2,False,False,False,False,True
+HV57CD40,AI20K Level 2,False,False,False,False,True
+HV583AB3,AI20K Level 2,False,False,False,False,True
+HV59364A,AI20K Level 2,False,False,False,False,True
+HV59EAB4,AI20K Level 3-4,False,False,False,True,True
+HV5A3449,AI20K Level 3-4,False,False,False,True,True
+HV5A6328,AI20K Level 3-4,False,False,False,False,True
+HV5A6ACE,AI20K Level 3-4,False,False,False,False,True
+HV5AF5F2,AI20K Level 3-4,False,False,False,True,True
+HV5B3DD6,AI20K Level 3-4,False,False,False,True,True
+HV5BC01C,AI20K Level 3-4,False,False,False,True,True
+HV5BCE94,AI20K Level 3-4,False,False,False,False,True
+HV5BDF9D,AI20K Level 3-4,False,False,False,True,True
+HV5C2AE2,AI20K Level 3-4,False,False,False,False,True
+HV5CDA68,AI20K Level 3-4,False,False,False,True,True
+HV5CF4C9,AI20K Level 2,False,False,False,False,True
+HV5D139B,AI20K Level 2,False,False,False,False,True
+HV5D2147,AI20K Level 2,False,False,False,False,True
+HV5E63ED,AI20K Level 2,False,False,False,False,True
+HV5E7542,AI20K Level 3-4,False,False,False,True,True
+HV5E98A2,AI20K Level 3-4,False,False,False,True,True
+HV5EE24E,AI20K Level 3-4,False,False,False,True,True
+HV5EF932,AI20K Level 3-4,False,False,False,False,True
+HV5F49F9,AI20K Level 2,False,False,False,False,True
+HV5F8A2D,AI20K Level 3-4,False,False,False,True,True
+HV5F9248,AI20K Level 2,False,False,False,False,True
+HV5F9F0E,AI20K Level 2,False,False,False,False,True
+HV5FA093,AI20K Level 3-4,False,False,False,False,True
+HV5FBE29,AI20K Level 2,False,False,False,False,True
+HV6008F9,AI20K Level 3-4,False,False,False,True,True
+HV6064ED,AI20K Level 2,False,False,False,False,True
+HV60A374,AI20K Level 3-4,False,False,False,True,True
+HV60E209,AI20K Level 3-4,False,False,False,True,True
+HV6191B2,AI20K Level 2,False,False,False,False,True
+HV6195DD,AI20K Level 2,False,False,False,False,True
+HV61DA03,AI20K Level 3-4,False,False,False,False,True
+HV61E1DF,AI20K Level 2,False,False,False,False,True
+HV61FDC6,AI20K Level 3-4,False,False,False,True,True
+HV621682,AI20K Level 3-4,False,False,False,False,True
+HV625D1C,AI20K Level 2,False,False,False,False,True
+HV62EE78,AI20K Level 3-4,False,False,False,True,True
+HV632F20,AI20K Level 3-4,False,False,False,False,True
+HV6333FD,AI20K Level 3-4,False,False,False,True,True
+HV6389DD,AI20K Level 3-4,False,False,False,True,True
+HV63E517,AI20K Level 3-4,False,False,False,True,True
+HV6485F6,AI20K Level 3-4,False,False,False,False,True
+HV64BD3E,AI20K Level 2,False,False,False,False,True
+HV64F624,AI20K Level 3-4,False,False,False,False,True
+HV6585B7,AI20K Level 2,False,False,False,False,True
+HV65D94D,AI20K Level 3-4,False,False,False,True,True
+HV65EFA9,AI20K Level 2,False,False,False,False,True
+HV65FBA9,AI20K Level 3-4,False,False,False,True,True
+HV66AE64,AI20K Level 3-4,False,False,False,False,True
+HV66B8C2,AI20K Level 3-4,False,False,False,True,True
+HV66CBDC,AI20K Level 3-4,False,False,False,True,True
+HV66DC34,AI20K Level 2,False,False,False,False,True
+HV6802D1,AI20K Level 3-4,False,False,False,True,True
+HV683792,AI20K Level 3-4,False,False,False,True,True
+HV683AD6,AI20K Level 3-4,False,False,False,True,True
+HV683ECB,AI20K Level 2,False,False,False,False,True
+HV689309,AI20K Level 3-4,False,False,False,True,True
+HV689BD7,AI20K Level 3-4,False,False,False,True,True
+HV68A043,AI20K Level 3-4,False,False,False,True,True
+HV68D8B5,AI20K Level 2,False,False,False,False,True
+HV6910E8,AI20K Level 2,False,False,False,False,True
+HV691CDD,AI20K Level 2,False,False,False,False,True
+HV696F62,AI20K Level 3-4,False,False,False,True,True
+HV697C8A,AI20K Level 3-4,False,False,False,True,True
+HV6A0184,AI20K Level 3-4,False,False,False,True,True
+HV6A829F,AI20K Level 3-4,False,False,False,False,True
+HV6AE486,AI20K Level 3-4,False,False,False,True,True
+HV6B8552,AI20K Level 3-4,False,False,False,True,True
+HV6C22B1,AI20K Level 3-4,False,False,False,True,True
+HV6C3D0D,AI20K Level 3-4,False,False,False,True,True
+HV6C5012,AI20K Level 3-4,False,False,False,True,True
+HV6C9F05,AI20K Level 3-4,False,False,False,False,True
+HV6CA490,AI20K Level 3-4,False,False,False,True,True
+HV6D2EB5,AI20K Level 3-4,False,False,False,True,True
+HV6E8057,AI20K Level 3-4,False,False,False,True,True
+HV6EF297,AI20K Level 3-4,False,False,False,False,True
+HV6F1066,AI20K Level 3-4,False,False,False,True,True
+HV6F1579,AI20K Level 3-4,False,False,False,False,True
+HV6F1594,AI20K Level 3-4,False,False,False,True,True
+HV6F8CF0,AI20K Level 3-4,False,False,False,False,True
+HV7025ED,AI20K Level 3-4,False,False,False,True,True
+HV702F6E,AI20K Level 3-4,False,False,False,True,True
+HV705E80,AI20K Level 3-4,False,False,False,False,True
+HV70CB42,AI20K Level 2,False,False,False,False,True
+HV70CE19,AI20K Level 3-4,False,False,False,True,True
+HV70D3CD,AI20K Level 3-4,False,False,False,False,True
+HV710714,AI20K Level 2,False,False,False,False,True
+HV7136A2,AI20K Level 3-4,False,False,False,True,True
+HV713F13,AI20K Level 3-4,False,False,False,True,True
+HV724CDB,AI20K Level 3-4,False,False,False,True,True
+HV726E51,AI20K Level 3-4,False,False,False,True,True
+HV72AF37,AI20K Level 3-4,False,False,False,False,True
+HV72FD2A,AI20K Level 2,False,False,False,False,True
+HV731AFB,AI20K Level 3-4,False,False,False,True,True
+HV739156,AI20K Level 3-4,False,False,False,True,True
+HV73AD00,AI20K Level 3-4,False,False,False,True,True
+HV73CA7F,AI20K Level 3-4,False,False,False,True,True
+HV7417CD,AI20K Level 2,False,False,False,False,True
+HV7418BC,AI20K Level 3-4,False,False,False,True,True
+HV743D1B,AI20K Level 3-4,False,False,False,True,True
+HV74478E,AI20K Level 3-4,False,False,False,False,True
+HV745A16,AI20K Level 3-4,False,False,False,True,True
+HV746374,AI20K Level 3-4,False,False,False,False,True
+HV74AA76,AI20K Level 3-4,False,False,False,False,True
+HV74EF5B,AI20K Level 2,False,False,False,False,True
+HV75A62E,AI20K Level 2,False,False,False,True,True
+HV75BA03,AI20K Level 3-4,False,False,False,True,True
+HV761844,AI20K Level 3-4,False,False,False,True,True
+HV76456C,AI20K Level 3-4,False,False,False,True,True
+HV7665D3,AI20K Level 3-4,False,False,False,True,True
+HV76ED2D,AI20K Level 3-4,False,False,False,True,True
+HV76FA41,AI20K Level 2,False,False,False,False,True
+HV770C8E,AI20K Level 3-4,False,False,False,True,True
+HV7730A1,AI20K Level 3-4,False,False,False,True,True
+HV778158,AI20K Level 3-4,False,False,False,False,True
+HV77937F,AI20K Level 2,False,False,False,False,True
+HV77E6D4,AI20K Level 3-4,False,False,False,True,True
+HV786AB2,AI20K Level 3-4,False,False,False,True,True
+HV7886C7,AI20K Level 3-4,False,False,False,True,True
+HV78BDC6,AI20K Level 3-4,False,False,False,False,True
+HV790573,AI20K Level 2,False,False,False,False,True
+HV790A24,AI20K Level 3-4,False,False,False,True,True
+HV797716,AI20K Level 3-4,False,False,False,True,True
+HV7980F0,AI20K Level 3-4,False,False,False,True,True
+HV798938,AI20K Level 3-4,False,False,False,True,True
+HV79C7F3,AI20K Level 2,False,False,False,False,True
+HV79D7A3,AI20K Level 3-4,False,False,False,True,True
+HV7A4C27,AI20K Level 3-4,False,False,False,False,True
+HV7A953B,AI20K Level 3-4,False,False,False,True,True
+HV7AC8D7,AI20K Level 2,False,False,False,False,True
+HV7ADA8E,AI20K Level 3-4,False,False,False,True,True
+HV7AF09F,AI20K Level 3-4,False,False,False,True,True
+HV7B3831,AI20K Level 2,False,False,False,True,True
+HV7B7F48,AI20K Level 2,False,False,False,False,True
+HV7BEF51,AI20K Level 3-4,False,False,False,True,True
+HV7C681A,AI20K Level 3-4,False,False,False,True,True
+HV7C70D7,AI20K Level 2,False,False,False,False,True
+HV7C9C9D,AI20K Level 2,False,False,False,False,True
+HV7D1D85,AI20K Level 3-4,False,False,False,True,True
+HV7D5329,AI20K Level 3-4,False,False,False,False,True
+HV7D55CC,AI20K Level 2,False,False,False,False,True
+HV7D8D45,AI20K Level 3-4,False,False,False,True,True
+HV7DA0FE,AI20K Level 2,False,False,False,False,True
+HV7E3307,AI20K Level 3-4,False,False,False,True,True
+HV7EA76F,AI20K Level 2,False,False,False,False,True
+HV7EE14D,AI20K Level 3-4,False,False,False,True,True
+HV7EE983,AI20K Level 3-4,False,False,False,False,True
+HV7F0928,AI20K Level 3-4,False,False,False,True,True
+HV7F2326,AI20K Level 3-4,False,False,False,True,True
+HV7F51F6,AI20K Level 3-4,False,False,False,True,True
+HV7FB90A,AI20K Level 2,False,False,False,False,True
+HV7FC521,AI20K Level 2,False,False,False,False,True
+HV801CF7,AI20K Level 3-4,False,False,False,False,True
+HV8022F4,AI20K Level 3-4,False,False,False,False,True
+HV803D74,AI20K Level 2,False,False,False,False,True
+HV803E08,AI20K Level 3-4,False,False,False,False,True
+HV8055F6,AI20K Level 2,False,False,False,False,True
+HV807017,AI20K Level 3-4,False,False,False,True,True
+HV80703A,AI20K Level 2,False,False,False,False,True
+HV8114B9,AI20K Level 3-4,False,False,False,False,True
+HV815C87,AI20K Level 2,False,False,False,False,True
+HV81AB82,AI20K Level 2,False,False,False,False,True
+HV82128F,AI20K Level 3-4,False,False,False,False,True
+HV824F40,AI20K Level 3-4,False,False,False,True,True
+HV82D4CB,AI20K Level 3-4,False,False,False,True,True
+HV82E574,AI20K Level 3-4,False,False,False,False,True
+HV8311AC,AI20K Level 2,False,False,False,False,True
+HV834062,AI20K Level 3-4,False,False,False,True,True
+HV839A29,AI20K Level 3-4,False,False,False,False,True
+HV83D23E,AI20K Level 2,False,False,False,False,True
+HV83EA3C,AI20K Level 3-4,False,False,False,True,True
+HV847DFF,AI20K Level 2,False,False,False,False,True
+HV8482C3,AI20K Level 3-4,False,False,False,False,True
+HV8487D7,AI20K Level 3-4,False,False,False,True,True
+HV852506,AI20K Level 3-4,False,False,False,True,True
+HV854A4D,AI20K Level 3-4,False,False,False,True,True
+HV8576E3,AI20K Level 2,False,False,False,False,True
+HV8586A7,AI20K Level 2,False,False,False,True,True
+HV85AAE7,AI20K Level 2,False,False,False,False,True
+HV870B7A,AI20K Level 3-4,False,False,False,False,True
+HV871FA0,AI20K Level 3-4,False,False,False,True,True
+HV87282D,AI20K Level 3-4,False,False,False,False,True
+HV8759AB,AI20K Level 2,False,False,False,False,True
+HV87795A,AI20K Level 3-4,False,False,False,False,True
+HV87AE02,AI20K Level 3-4,False,False,False,True,True
+HV87B157,AI20K Level 3-4,False,False,False,True,True
+HV88E534,AI20K Level 2,False,False,False,False,True
+HV88FD8F,AI20K Level 3-4,False,False,False,True,True
+HV894881,AI20K Level 3-4,False,False,False,False,True
+HV89B683,AI20K Level 2,False,False,False,False,True
+HV8A9EEC,AI20K Level 3-4,False,False,False,False,True
+HV8AC5C1,AI20K Level 2,False,False,False,False,True
+HV8AD02C,AI20K Level 2,False,False,False,True,True
+HV8AF720,AI20K Level 3-4,False,False,False,False,True
+HV8B4F48,AI20K Level 3-4,False,False,False,True,True
+HV8B8633,AI20K Level 3-4,False,False,False,True,True
+HV8B9262,AI20K Level 3-4,False,False,False,True,True
+HV8C3457,AI20K Level 3-4,False,False,False,False,True
+HV8CBAA0,AI20K Level 2,False,False,False,False,True
+HV8D38EE,AI20K Level 3-4,False,False,False,False,True
+HV8D624E,AI20K Level 2,False,False,False,False,True
+HV8DA2DD,AI20K Level 2,False,False,False,False,True
+HV8DD165,AI20K Level 3-4,False,False,False,False,True
+HV8DF681,AI20K Level 3-4,False,False,False,False,True
+HV8E0089,AI20K Level 2,False,False,False,False,True
+HV8E3776,AI20K Level 2,False,False,False,False,True
+HV8E6899,AI20K Level 3-4,False,False,False,False,True
+HV8E7295,AI20K Level 2,False,False,False,False,True
+HV8ECA6F,AI20K Level 3-4,False,False,False,False,True
+HV8EE28B,AI20K Level 3-4,False,False,False,False,True
+HV8EF69B,AI20K Level 2,False,False,False,False,True
+HV8F02B1,AI20K Level 2,False,False,False,False,True
+HV8F3771,AI20K Level 3-4,False,False,False,False,True
+HV8F6474,AI20K Level 2,False,False,False,False,True
+HV8F7DDE,AI20K Level 3-4,False,False,False,False,True
+HV8F85F1,AI20K Level 2,False,False,False,False,True
+HV8FDA5B,AI20K Level 3-4,False,False,False,False,True
+HV900040,AI20K Level 3-4,False,False,False,True,True
+HV9006EC,AI20K Level 3-4,False,False,False,False,True
+HV903BA7,AI20K Level 3-4,False,False,False,True,True
+HV905D28,AI20K Level 3-4,False,False,False,True,True
+HV90953D,AI20K Level 2,False,False,False,False,True
+HV913733,AI20K Level 3-4,False,False,False,True,True
+HV9166F3,AI20K Level 3-4,False,False,False,True,True
+HV91A504,AI20K Level 2,False,False,False,False,True
+HV91C0D3,AI20K Level 3-4,False,False,False,False,True
+HV91EA4D,AI20K Level 3-4,False,False,False,True,True
+HV91EC5A,AI20K Level 3-4,False,False,False,False,True
+HV92535F,AI20K Level 2,False,False,False,False,True
+HV92EECA,AI20K Level 3-4,False,False,False,False,True
+HV932488,AI20K Level 2,False,False,False,False,True
+HV932FC1,AI20K Level 3-4,False,False,False,True,True
+HV9334A1,AI20K Level 3-4,False,False,False,True,True
+HV935A51,AI20K Level 2,False,False,False,False,True
+HV947817,AI20K Level 3-4,False,False,False,False,True
+HV9484CD,AI20K Level 3-4,False,False,False,True,True
+HV949369,AI20K Level 3-4,False,False,False,True,True
+HV94C2F3,AI20K Level 3-4,False,False,False,False,True
+HV94FC2A,AI20K Level 3-4,False,False,False,True,True
+HV954224,AI20K Level 3-4,False,False,False,True,True
+HV956E5D,AI20K Level 3-4,False,False,False,True,True
+HV9607F5,AI20K Level 2,False,False,False,False,True
+HV963299,AI20K Level 3-4,False,False,False,True,True
+HV964D57,AI20K Level 3-4,False,False,False,True,True
+HV967303,AI20K Level 2,False,False,False,False,True
+HV96A352,AI20K Level 2,False,False,False,False,True
+HV96A457,AI20K Level 2,False,False,False,True,True
+HV96C2EC,AI20K Level 3-4,False,False,False,True,True
+HV96DC2E,AI20K Level 2,False,False,False,False,True
+HV9743F2,AI20K Level 3-4,False,False,False,True,True
+HV9782C8,AI20K Level 2,False,False,False,False,True
+HV97A167,AI20K Level 3-4,False,False,False,True,True
+HV97FD3D,AI20K Level 2,False,False,False,False,True
+HV9808E5,AI20K Level 3-4,False,False,False,False,True
+HV981437,AI20K Level 3-4,False,False,False,True,True
+HV98543E,AI20K Level 2,False,False,False,False,True
+HV9883AA,AI20K Level 3-4,False,False,False,False,True
+HV98D81D,AI20K Level 2,False,False,False,False,True
+HV994333,AI20K Level 3-4,False,False,False,False,True
+HV99A723,AI20K Level 2,False,False,False,False,True
+HV99E38A,AI20K Level 3-4,False,False,False,True,True
+HV9A5AEF,AI20K Level 2,False,False,False,False,True
+HV9A74B2,AI20K Level 3-4,False,False,False,False,True
+HV9B0302,AI20K Level 2,False,False,False,False,True
+HV9B5403,AI20K Level 3-4,False,False,False,False,True
+HV9B9894,AI20K Level 2,False,False,False,False,True
+HV9BDE1D,AI20K Level 2,False,False,False,False,True
+HV9C4B12,AI20K Level 3-4,False,False,False,False,True
+HV9C72DE,AI20K Level 3-4,False,False,False,True,True
+HV9C76B7,AI20K Level 3-4,False,False,False,False,True
+HV9C816E,AI20K Level 2,False,False,False,False,True
+HV9D4297,AI20K Level 2,False,False,False,False,True
+HV9DA3A2,AI20K Level 2,False,False,False,True,True
+HV9DB1EC,AI20K Level 2,False,False,False,False,True
+HV9E4F4A,AI20K Level 3-4,False,False,False,True,True
+HV9E87E0,AI20K Level 3-4,False,False,False,True,True
+HV9F349F,AI20K Level 3-4,False,False,False,True,True
+HV9F4685,AI20K Level 3-4,False,False,False,True,True
+HV9F71D6,AI20K Level 3-4,False,False,False,False,True
+HVA01FA2,AI20K Level 3-4,False,False,False,True,True
+HVA053E2,AI20K Level 3-4,False,False,False,True,True
+HVA05C08,AI20K Level 3-4,False,False,False,True,True
+HVA0D43A,AI20K Level 2,False,False,False,False,True
+HVA11E2E,AI20K Level 2,False,False,False,False,True
+HVA14FF1,AI20K Level 3-4,False,False,False,True,True
+HVA16A59,AI20K Level 2,False,False,False,False,True
+HVA1782E,AI20K Level 3-4,False,False,False,True,True
+HVA1785C,AI20K Level 2,False,False,False,False,True
+HVA19E7F,AI20K Level 3-4,False,False,False,True,True
+HVA1DD95,AI20K Level 3-4,False,False,False,True,True
+HVA200A4,AI20K Level 2,False,False,False,True,True
+HVA21205,AI20K Level 3-4,False,False,False,True,True
+HVA24C5F,AI20K Level 3-4,False,False,False,False,True
+HVA25C72,AI20K Level 3-4,False,False,False,True,True
+HVA2A05F,AI20K Level 3-4,False,False,False,True,True
+HVA2A763,AI20K Level 2,False,False,False,False,True
+HVA33C75,AI20K Level 2,False,False,False,False,True
+HVA35B06,AI20K Level 2,False,False,False,False,True
+HVA3E2F4,AI20K Level 3-4,False,False,False,True,True
+HVA3F198,AI20K Level 3-4,False,False,False,False,True
+HVA40F0A,AI20K Level 3-4,False,False,False,False,True
+HVA490DE,AI20K Level 3-4,False,False,False,False,True
+HVA4DD36,AI20K Level 3-4,False,False,False,True,True
+HVA50CA0,AI20K Level 3-4,False,False,False,True,True
+HVA54ECF,AI20K Level 3-4,False,False,False,False,True
+HVA5C260,AI20K Level 3-4,False,False,False,True,True
+HVA5E9F0,AI20K Level 3-4,False,False,False,True,True
+HVA60722,AI20K Level 2,False,False,False,False,True
+HVA720A3,AI20K Level 2,False,False,False,False,True
+HVA75D60,AI20K Level 3-4,False,False,False,False,True
+HVA7E0B9,AI20K Level 2,False,False,False,False,True
+HVA7E7E9,AI20K Level 2,False,False,False,False,True
+HVA81C94,AI20K Level 2,False,False,False,False,True
+HVA84402,AI20K Level 2,False,False,False,False,True
+HVA880C2,AI20K Level 2,False,False,False,False,True
+HVA90E2C,AI20K Level 3-4,False,False,False,False,True
+HVA95527,AI20K Level 2,False,False,False,False,True
+HVA9567F,AI20K Level 2,False,False,False,False,True
+HVA9758D,AI20K Level 3-4,False,False,False,True,True
+HVA9E4B0,AI20K Level 2,False,False,False,False,True
+HVAA26B3,AI20K Level 2,False,False,False,False,True
+HVAA45AC,AI20K Level 2,False,False,False,False,True
+HVAA8A93,AI20K Level 2,False,False,False,False,True
+HVAB21D3,AI20K Level 3-4,False,False,False,True,True
+HVAB72D7,AI20K Level 3-4,False,False,False,True,True
+HVABA4CA,AI20K Level 3-4,False,False,False,False,True
+HVABD9DD,AI20K Level 3-4,False,False,False,True,True
+HVAC1241,AI20K Level 2,False,False,False,False,True
+HVAC4BB4,AI20K Level 2,False,False,False,False,True
+HVAC584F,AI20K Level 3-4,False,False,False,True,True
+HVACA735,AI20K Level 3-4,False,False,False,True,True
+HVACACFE,AI20K Level 3-4,False,False,False,True,True
+HVACDDA7,AI20K Level 2,False,False,False,False,True
+HVAD44F3,AI20K Level 2,False,False,False,False,True
+HVAD7BED,AI20K Level 3-4,False,False,False,False,True
+HVAE0A36,AI20K Level 3-4,False,False,False,False,True
+HVAE5100,AI20K Level 3-4,False,False,False,True,True
+HVAE593C,AI20K Level 2,False,False,False,False,True
+HVAF0012,AI20K Level 3-4,False,False,False,True,True
+HVAF59E9,AI20K Level 3-4,False,False,False,True,True
+HVAFA718,AI20K Level 2,False,False,False,False,True
+HVAFF26B,AI20K Level 2,False,False,False,False,True
+HVAFF348,AI20K Level 3-4,False,False,False,True,True
+HVB02461,AI20K Level 3-4,False,False,False,False,True
+HVB06EA7,AI20K Level 3-4,False,False,False,True,True
+HVB09A04,AI20K Level 2,False,False,False,False,True
+HVB0E5D2,AI20K Level 2,False,False,False,False,True
+HVB1439D,AI20K Level 3-4,False,False,False,True,True
+HVB1F02E,AI20K Level 3-4,False,False,False,True,True
+HVB210E5,AI20K Level 3-4,False,False,False,False,True
+HVB22114,AI20K Level 3-4,False,False,False,False,True
+HVB2511C,AI20K Level 3-4,False,False,False,True,True
+HVB2944D,AI20K Level 2,False,False,False,False,True
+HVB29BD1,AI20K Level 3-4,False,False,False,True,True
+HVB2C040,AI20K Level 2,False,False,False,False,True
+HVB35F0F,AI20K Level 3-4,False,False,False,True,True
+HVB43E8C,AI20K Level 3-4,False,False,False,True,True
+HVB44ADA,AI20K Level 3-4,False,False,False,True,True
+HVB46383,AI20K Level 3-4,False,False,False,True,True
+HVB4CFD0,AI20K Level 3-4,False,False,False,False,True
+HVB4E0D6,AI20K Level 3-4,False,False,False,True,True
+HVB501E2,AI20K Level 3-4,False,False,False,True,True
+HVB5F437,AI20K Level 3-4,False,False,False,True,True
+HVB6181E,AI20K Level 3-4,False,False,False,False,True
+HVB6A212,AI20K Level 3-4,False,False,False,True,True
+HVB6BD04,AI20K Level 3-4,False,False,False,True,True
+HVB6F967,AI20K Level 3-4,False,False,False,False,True
+HVB746F2,AI20K Level 2,False,False,False,False,True
+HVB776B3,AI20K Level 3-4,False,False,False,True,True
+HVB7B0E7,AI20K Level 3-4,False,False,False,True,True
+HVB7E652,AI20K Level 3-4,False,False,False,True,True
+HVB832C2,AI20K Level 2,False,False,False,False,True
+HVB8512C,AI20K Level 2,False,False,False,False,True
+HVB90177,AI20K Level 2,False,False,False,True,True
+HVB9C24C,AI20K Level 2,False,False,False,False,True
+HVBA6916,AI20K Level 3-4,False,False,False,True,True
+HVBA7674,AI20K Level 3-4,False,False,False,False,True
+HVBA7E49,AI20K Level 2,False,False,False,False,True
+HVBAA400,AI20K Level 3-4,False,False,False,True,True
+HVBAAD78,AI20K Level 2,False,False,False,False,True
+HVBBCFFA,AI20K Level 3-4,False,False,False,True,True
+HVBC5FA6,AI20K Level 2,False,False,False,False,True
+HVBC6083,AI20K Level 2,False,False,False,False,True
+HVBC6542,AI20K Level 3-4,False,False,False,True,True
+HVBC768B,AI20K Level 3-4,False,False,False,True,True
+HVBC9EBF,AI20K Level 3-4,False,False,False,False,True
+HVBCBC0E,AI20K Level 3-4,False,False,False,False,True
+HVBD83B3,AI20K Level 3-4,False,False,False,True,True
+HVBD90C8,AI20K Level 2,False,False,False,False,True
+HVBD95F3,AI20K Level 3-4,False,False,False,False,True
+HVBD97A7,AI20K Level 2,False,False,False,False,True
+HVBD9D6C,AI20K Level 3-4,False,False,False,False,True
+HVBDC601,AI20K Level 3-4,False,False,False,False,True
+HVBDDBD0,AI20K Level 3-4,False,False,False,True,True
+HVBE2A01,AI20K Level 3-4,False,False,False,True,True
+HVBE84D6,AI20K Level 2,False,False,False,False,True
+HVBE9CFC,AI20K Level 3-4,False,False,False,True,True
+HVBEA7E0,AI20K Level 2,False,False,False,False,True
+HVBEA7E4,AI20K Level 2,False,False,False,False,True
+HVBF3555,AI20K Level 3-4,False,False,False,True,True
+HVBF45E9,AI20K Level 3-4,False,False,False,True,True
+HVBFF008,AI20K Level 2,False,False,False,False,True
+HVC00F4B,AI20K Level 3-4,False,False,False,True,True
+HVC016CD,AI20K Level 3-4,False,False,False,True,True
+HVC0434D,AI20K Level 3-4,False,False,False,True,True
+HVC058DE,AI20K Level 3-4,False,False,False,True,True
+HVC0C827,AI20K Level 3-4,False,False,False,True,True
+HVC0CC0B,AI20K Level 3-4,False,False,False,True,True
+HVC0CC33,AI20K Level 3-4,False,False,False,True,True
+HVC0DB03,AI20K Level 3-4,False,False,False,True,True
+HVC133F0,AI20K Level 3-4,False,False,False,True,True
+HVC1906B,AI20K Level 3-4,False,False,False,True,True
+HVC1B0B7,AI20K Level 2,False,False,False,False,True
+HVC1C7FB,AI20K Level 3-4,False,False,False,True,True
+HVC1D82C,AI20K Level 2,False,False,False,False,True
+HVC1DCFB,AI20K Level 3-4,False,False,False,True,True
+HVC1E18A,AI20K Level 3-4,False,False,False,False,True
+HVC1EF39,AI20K Level 2,False,False,False,False,True
+HVC26545,AI20K Level 3-4,False,False,False,True,True
+HVC279C9,AI20K Level 2,False,False,False,False,True
+HVC28786,AI20K Level 3-4,False,False,False,True,True
+HVC2A2C7,AI20K Level 3-4,False,False,False,True,True
+HVC2B90F,AI20K Level 3-4,False,False,False,False,True
+HVC2BD3C,AI20K Level 3-4,False,False,False,False,True
+HVC2D24F,AI20K Level 3-4,False,False,False,False,True
+HVC3658B,AI20K Level 3-4,False,False,False,True,True
+HVC38CD9,AI20K Level 3-4,False,False,False,True,True
+HVC3A4A2,AI20K Level 3-4,False,False,False,True,True
+HVC3CEF1,AI20K Level 3-4,False,False,False,True,True
+HVC3D38A,AI20K Level 2,False,False,False,False,True
+HVC40F1F,AI20K Level 3-4,False,False,False,True,True
+HVC41B42,AI20K Level 3-4,False,False,False,True,True
+HVC4222E,AI20K Level 3-4,False,False,False,False,True
+HVC43B32,AI20K Level 2,False,False,False,False,True
+HVC454F4,AI20K Level 3-4,False,False,False,True,True
+HVC4F80D,AI20K Level 3-4,False,False,False,False,True
+HVC50C66,AI20K Level 2,False,False,False,False,True
+HVC53F5C,AI20K Level 3-4,False,False,False,False,True
+HVC56DA7,AI20K Level 2,False,False,False,False,True
+HVC56EBE,AI20K Level 2,False,False,False,False,True
+HVC5925B,AI20K Level 3-4,False,False,False,False,True
+HVC5C449,AI20K Level 3-4,False,False,False,True,True
+HVC5D0F6,AI20K Level 3-4,False,False,False,True,True
+HVC5DEF5,AI20K Level 3-4,False,False,False,True,True
+HVC5E980,AI20K Level 3-4,False,False,False,False,True
+HVC6241C,AI20K Level 3-4,False,False,False,False,True
+HVC66344,AI20K Level 3-4,False,False,False,True,True
+HVC6B1A7,AI20K Level 2,False,False,False,False,True
+HVC710AE,AI20K Level 3-4,False,False,False,True,True
+HVC74B93,AI20K Level 3-4,False,False,False,True,True
+HVC78992,AI20K Level 3-4,False,False,False,True,True
+HVC7AF80,AI20K Level 3-4,False,False,False,True,True
+HVC7DCD6,AI20K Level 3-4,False,False,False,True,True
+HVC7E828,AI20K Level 3-4,False,False,False,False,True
+HVC847F2,AI20K Level 3-4,False,False,False,True,True
+HVC88AC9,AI20K Level 3-4,False,False,False,True,True
+HVC898FF,AI20K Level 2,False,False,False,False,True
+HVC8DA61,AI20K Level 3-4,False,False,False,False,True
+HVC8F3F1,AI20K Level 2,False,False,False,False,True
+HVC8FE3A,AI20K Level 3-4,False,False,False,False,True
+HVC990C3,AI20K Level 3-4,False,False,False,True,True
+HVC9ADBE,AI20K Level 3-4,False,False,False,True,True
+HVCA4625,AI20K Level 3-4,False,False,False,True,True
+HVCADE69,AI20K Level 3-4,False,False,False,False,True
+HVCB0296,AI20K Level 3-4,False,False,False,False,True
+HVCB560E,AI20K Level 3-4,False,False,False,True,True
+HVCBC3F2,AI20K Level 3-4,False,False,False,True,True
+HVCBD9E4,AI20K Level 3-4,False,False,False,False,True
+HVCC00DD,AI20K Level 3-4,False,False,False,True,True
+HVCC825E,AI20K Level 3-4,False,False,False,False,True
+HVCCBDC2,AI20K Level 3-4,False,False,False,True,True
+HVCD2ED6,AI20K Level 3-4,False,False,False,False,True
+HVCD4759,AI20K Level 2,False,False,False,False,True
+HVCD6BC3,AI20K Level 3-4,False,False,False,False,True
+HVCDF030,AI20K Level 3-4,False,False,False,True,True
+HVCE0A42,AI20K Level 2,False,False,False,False,True
+HVCE6EA1,AI20K Level 3-4,False,False,False,True,True
+HVCF4F36,AI20K Level 2,False,False,False,False,True
+HVCF5395,AI20K Level 2,False,False,False,False,True
+HVD000C2,AI20K Level 2,False,False,False,False,True
+HVD02B51,AI20K Level 3-4,False,False,False,True,True
+HVD06578,AI20K Level 3-4,False,False,False,True,True
+HVD065F2,AI20K Level 2,False,False,False,False,True
+HVD0A749,AI20K Level 3-4,False,False,False,True,True
+HVD0AA04,AI20K Level 2,False,False,False,False,True
+HVD0B4C2,AI20K Level 2,False,False,False,False,True
+HVD111F6,AI20K Level 3-4,False,False,False,False,True
+HVD12907,AI20K Level 3-4,False,False,False,True,True
+HVD135FB,AI20K Level 3-4,False,False,False,True,True
+HVD1C634,AI20K Level 3-4,False,False,False,False,True
+HVD1F5D7,AI20K Level 3-4,False,False,False,True,True
+HVD227E4,AI20K Level 3-4,False,False,False,True,True
+HVD2CF08,AI20K Level 3-4,False,False,False,True,True
+HVD2F830,AI20K Level 3-4,False,False,False,False,True
+HVD2FCA7,AI20K Level 3-4,False,False,False,True,True
+HVD3497D,AI20K Level 3-4,False,False,False,False,True
+HVD371D4,AI20K Level 2,False,False,False,False,True
+HVD37613,AI20K Level 2,False,False,False,False,True
+HVD37711,AI20K Level 2,False,False,False,False,True
+HVD39139,AI20K Level 3-4,False,False,False,True,True
+HVD3D04F,AI20K Level 3-4,False,False,False,False,True
+HVD3FBF4,AI20K Level 3-4,False,False,False,False,True
+HVD41B0E,AI20K Level 3-4,False,False,False,True,True
+HVD46D69,AI20K Level 2,False,False,False,False,True
+HVD48E3F,AI20K Level 3-4,False,False,False,True,True
+HVD4A040,AI20K Level 3-4,False,False,False,True,True
+HVD5020C,AI20K Level 2,False,False,False,False,True
+HVD5080B,AI20K Level 3-4,False,False,False,True,True
+HVD590A9,AI20K Level 3-4,False,False,False,False,True
+HVD5F8CC,AI20K Level 3-4,False,False,False,True,True
+HVD630C1,AI20K Level 2,False,False,False,True,True
+HVD677D7,AI20K Level 3-4,False,False,False,True,True
+HVD705D4,AI20K Level 3-4,False,False,False,False,True
+HVD74DBE,AI20K Level 3-4,False,False,False,True,True
+HVD7769A,AI20K Level 2,False,False,False,False,True
+HVD7AC99,AI20K Level 3-4,False,False,False,True,True
+HVD7C368,AI20K Level 2,False,False,False,False,True
+HVD7C50F,AI20K Level 3-4,False,False,False,True,True
+HVD81D5F,AI20K Level 2,False,False,False,False,True
+HVD92D2E,AI20K Level 3-4,False,False,False,False,True
+HVD93E5A,AI20K Level 3-4,False,False,False,True,True
+HVD943A5,AI20K Level 3-4,False,False,False,True,True
+HVD9D0DC,AI20K Level 3-4,False,False,False,False,True
+HVDA033C,AI20K Level 3-4,False,False,False,False,True
+HVDA4F92,AI20K Level 2,False,False,False,False,True
+HVDA8EF0,AI20K Level 3-4,False,False,False,False,True
+HVDA8FB0,AI20K Level 2,False,False,False,False,True
+HVDAAC56,AI20K Level 2,False,False,False,False,True
+HVDB3A5C,AI20K Level 2,False,False,False,False,True
+HVDB5201,AI20K Level 3-4,False,False,False,True,True
+HVDB7BA4,AI20K Level 3-4,False,False,False,False,True
+HVDBFD83,AI20K Level 3-4,False,False,False,False,True
+HVDC505F,AI20K Level 3-4,False,False,False,False,True
+HVDC5126,AI20K Level 2,False,False,False,False,True
+HVDC9CB7,AI20K Level 2,False,False,False,False,True
+HVDCE414,AI20K Level 2,False,False,False,False,True
+HVDD0F67,AI20K Level 3-4,False,False,False,True,True
+HVDD1FD6,AI20K Level 2,False,False,False,False,True
+HVDD5D1E,AI20K Level 3-4,False,False,False,False,True
+HVDD6466,AI20K Level 3-4,False,False,False,False,True
+HVDD72FC,AI20K Level 3-4,False,False,False,True,True
+HVDDB0B2,AI20K Level 3-4,False,False,False,True,True
+HVDE6A26,AI20K Level 3-4,False,False,False,True,True
+HVDEC27B,AI20K Level 3-4,False,False,False,True,True
+HVE06993,AI20K Level 3-4,False,False,False,False,True
+HVE0EDA6,AI20K Level 3-4,False,False,False,True,True
+HVE11456,AI20K Level 3-4,False,False,False,False,True
+HVE1221F,AI20K Level 3-4,False,False,False,True,True
+HVE196BF,AI20K Level 3-4,False,False,False,False,True
+HVE1AF69,AI20K Level 3-4,False,False,False,False,True
+HVE1E085,AI20K Level 3-4,False,False,False,True,True
+HVE1F2C5,AI20K Level 3-4,False,False,False,True,True
+HVE1F9B5,AI20K Level 3-4,False,False,False,True,True
+HVE207A4,AI20K Level 3-4,False,False,False,True,True
+HVE21E6A,AI20K Level 3-4,False,False,False,True,True
+HVE2AE84,AI20K Level 3-4,False,False,False,False,True
+HVE3033F,AI20K Level 3-4,False,False,False,True,True
+HVE3E596,AI20K Level 3-4,False,False,False,False,True
+HVE3FF21,AI20K Level 3-4,False,False,False,True,True
+HVE49F17,AI20K Level 3-4,False,False,False,False,True
+HVE4C8C1,AI20K Level 2,False,False,False,False,True
+HVE4E14F,AI20K Level 3-4,False,False,False,True,True
+HVE53CAE,AI20K Level 2,False,False,False,False,True
+HVE55A05,AI20K Level 3-4,False,False,False,True,True
+HVE5D81D,AI20K Level 3-4,False,False,False,False,True
+HVE631D0,AI20K Level 3-4,False,False,False,False,True
+HVE6989D,AI20K Level 3-4,False,False,False,True,True
+HVE6DED8,AI20K Level 3-4,False,False,False,True,True
+HVE6F427,AI20K Level 2,False,False,False,False,True
+HVE73191,AI20K Level 2,False,False,False,False,True
+HVE7475D,AI20K Level 3-4,False,False,False,True,True
+HVE7502F,AI20K Level 3-4,False,False,False,False,True
+HVE75697,AI20K Level 2,False,False,False,False,True
+HVE7962D,AI20K Level 3-4,False,False,False,False,True
+HVE7B695,AI20K Level 2,False,False,False,False,True
+HVE848B3,AI20K Level 3-4,False,False,False,False,True
+HVE88327,AI20K Level 2,False,False,False,True,True
+HVE900DF,AI20K Level 2,False,False,False,False,True
+HVE91017,AI20K Level 3-4,False,False,False,False,True
+HVE92B34,AI20K Level 2,False,False,False,False,True
+HVE9F1DC,AI20K Level 2,False,False,False,False,True
+HVEA0228,AI20K Level 3-4,False,False,False,False,True
+HVEA3195,AI20K Level 2,False,False,False,False,True
+HVEA447C,AI20K Level 3-4,False,False,False,True,True
+HVEA9ED3,AI20K Level 3-4,False,False,False,True,True
+HVEACC22,AI20K Level 3-4,False,False,False,True,True
+HVEB7083,AI20K Level 3-4,False,False,False,True,True
+HVEB735A,AI20K Level 3-4,False,False,False,True,True
+HVEB835D,AI20K Level 3-4,False,False,False,True,True
+HVEB9F1B,AI20K Level 2,False,False,False,False,True
+HVEBBE22,AI20K Level 3-4,False,False,False,True,True
+HVEC1256,AI20K Level 2,False,False,False,False,True
+HVEC3207,AI20K Level 2,False,False,False,False,True
+HVEC553D,AI20K Level 3-4,False,False,False,True,True
+HVECD631,AI20K Level 3-4,False,False,False,False,True
+HVED2079,AI20K Level 2,False,False,False,False,True
+HVEDBE34,AI20K Level 3-4,False,False,False,True,True
+HVEE0C70,AI20K Level 2,False,False,False,False,True
+HVEEAAA3,AI20K Level 3-4,False,False,False,True,True
+HVEEAB27,AI20K Level 2,False,False,False,False,True
+HVEEC30C,AI20K Level 2,False,False,False,False,True
+HVEF465D,AI20K Level 3-4,False,False,False,False,True
+HVEF793B,AI20K Level 3-4,False,False,False,False,True
+HVEF7EC2,AI20K Level 3-4,False,False,False,True,True
+HVEFA9D1,AI20K Level 3-4,False,False,False,False,True
+HVF02C30,AI20K Level 3-4,False,False,False,True,True
+HVF039E0,AI20K Level 2,False,False,False,False,True
+HVF0A6BC,AI20K Level 3-4,False,False,False,True,True
+HVF0E8E9,AI20K Level 2,False,False,False,False,True
+HVF14134,AI20K Level 2,False,False,False,False,True
+HVF14E23,AI20K Level 3-4,False,False,False,False,True
+HVF16A06,AI20K Level 2,False,False,False,False,True
+HVF1A108,AI20K Level 2,False,False,False,False,True
+HVF1CE3B,AI20K Level 3-4,False,False,False,True,True
+HVF1D05B,AI20K Level 3-4,False,False,False,True,True
+HVF27B7F,AI20K Level 3-4,False,False,False,True,True
+HVF27F3D,AI20K Level 3-4,False,False,False,True,True
+HVF28F52,AI20K Level 2,False,False,False,False,True
+HVF2CC90,AI20K Level 3-4,False,False,False,False,True
+HVF2E83D,AI20K Level 2,False,False,False,False,True
+HVF2FBAE,AI20K Level 3-4,False,False,False,False,True
+HVF34414,AI20K Level 2,False,False,False,False,True
+HVF36553,AI20K Level 3-4,False,False,False,False,True
+HVF37781,AI20K Level 3-4,False,False,False,False,True
+HVF377A0,AI20K Level 3-4,False,False,False,False,True
+HVF3C002,AI20K Level 3-4,False,False,False,True,True
+HVF499D2,AI20K Level 3-4,False,False,False,True,True
+HVF4A4C6,AI20K Level 3-4,False,False,False,True,True
+HVF4E666,AI20K Level 2,False,False,False,False,True
+HVF52AFC,AI20K Level 2,False,False,False,False,True
+HVF5F005,AI20K Level 2,False,False,False,False,True
+HVF60C9B,AI20K Level 2,False,False,False,False,True
+HVF60CAD,AI20K Level 3-4,False,False,False,True,True
+HVF69729,AI20K Level 3-4,False,False,False,False,True
+HVF6BCB3,AI20K Level 3-4,False,False,False,True,True
+HVF6FD6E,AI20K Level 3-4,False,False,False,True,True
+HVF747DB,AI20K Level 2,False,False,False,False,True
+HVF77C65,AI20K Level 3-4,False,False,False,True,True
+HVF78281,AI20K Level 3-4,False,False,False,True,True
+HVF7B538,AI20K Level 2,False,False,False,False,True
+HVF80AD2,AI20K Level 2,False,False,False,False,True
+HVF814E0,AI20K Level 3-4,False,False,False,True,True
+HVF8A00B,AI20K Level 3-4,False,False,False,False,True
+HVF8A342,AI20K Level 3-4,False,False,False,True,True
+HVF9152C,AI20K Level 2,False,False,False,False,True
+HVF945FF,AI20K Level 2,False,False,False,False,True
+HVF955B3,AI20K Level 2,False,False,False,False,True
+HVF974E9,AI20K Level 2,False,False,False,False,True
+HVF98704,AI20K Level 3-4,False,False,False,True,True
+HVF9C540,AI20K Level 3-4,False,False,False,False,True
+HVFA0561,AI20K Level 2,False,False,False,False,True
+HVFA5331,AI20K Level 3-4,False,False,False,True,True
+HVFA645A,AI20K Level 3-4,False,False,False,True,True
+HVFA75C6,AI20K Level 3-4,False,False,False,True,True
+HVFA8662,AI20K Level 3-4,False,False,False,True,True
+HVFAA6B1,AI20K Level 2,False,False,False,False,True
+HVFAD227,AI20K Level 3-4,False,False,False,True,True
+HVFBC61C,AI20K Level 3-4,False,False,False,True,True
+HVFC44B0,AI20K Level 3-4,False,False,False,False,True
+HVFCFE09,AI20K Level 3-4,False,False,False,False,True
+HVFD2372,AI20K Level 3-4,False,False,False,False,True
+HVFD6364,AI20K Level 3-4,False,False,False,False,True
+HVFD65F5,AI20K Level 2,False,False,False,False,True
+HVFDD02D,AI20K Level 2,False,False,False,False,True
+HVFDD94E,AI20K Level 2,False,False,False,False,True
+HVFDF019,AI20K Level 3-4,False,False,False,False,True
+HVFE0E6C,AI20K Level 3-4,False,False,False,True,True
+HVFE1CAA,AI20K Level 3-4,False,False,False,True,True
+HVFE6ABE,AI20K Level 3-4,False,False,False,True,True
+HVFEAECB,AI20K Level 2,False,False,False,False,True
+HVFEDBBB,AI20K Level 3-4,False,False,False,True,True
+HVFF3C3A,AI20K Level 3-4,False,False,False,True,True
+HVFF9D40,AI20K Level 3-4,False,False,False,True,True
+HVFFA2BB,AI20K Level 3-4,False,False,False,False,True
+HVFFD323,AI20K Level 3-4,False,False,False,False,True
+HVA13D3D,(không ghi),False,True,False,True,False
+HV5BB83D,(không ghi),False,True,False,True,False
+HV99A683,(không ghi),False,True,False,True,False

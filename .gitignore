@@ -2,3 +2,6 @@
 __pycache__/
 .ipynb_checkpoints/
 *.zip
+
+# file có chữ người học, chỉ dùng trên máy
+work/3-labeling/_private/
